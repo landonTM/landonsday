@@ -5,97 +5,165 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Games — Landon's Day</title>
     <link rel="stylesheet" href="./assets/css/styles.css">
-    <link rel="stylesheet" href="./assets/css/wii.css">
     <link rel="stylesheet" href="./assets/css/wii-channels.css">
+    <link rel="stylesheet" href="./assets/css/arcade.css">
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Games — Landon's Day">
-    <meta property="og:description" content="Live Marvel Rivals stats, my Steam library, Hypixel stats, and a 360° look at our Minecraft Realm.">
+    <meta property="og:description" content="Landon's Arcade: Marvel Rivals, my Steam library, WWE 2K, GTA V, horror games, Hypixel, Overwatch and our Minecraft Realm, plus every Steam achievement.">
     <meta property="og:url" content="https://www.landonday.com/games">
-    <meta property="og:image" content="https://www.landonday.com/assets/images/games.png">
+    <meta property="og:image" content="https://www.landonday.com/assets/images/arcade-card.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Games — Landon's Day">
-    <meta name="twitter:description" content="Live Marvel Rivals stats, my Steam library, Hypixel stats, and a 360° look at our Minecraft Realm.">
-    <meta name="twitter:image" content="https://www.landonday.com/assets/images/games.png">
+    <meta name="twitter:description" content="Landon's Arcade: Marvel Rivals, my Steam library, WWE 2K, GTA V, horror games, Hypixel, Overwatch and our Minecraft Realm, plus every Steam achievement.">
+    <meta name="twitter:image" content="https://www.landonday.com/assets/images/arcade-card.jpg">
 
     <link rel="stylesheet" href="./assets/css/halloween.css">
     <script src="./assets/js/halloween.js"></script>
 </head>
-<body class="games-page wii">
+<body class="games-page arcade-page">
 
-    <!-- Health & safety screen (once per visit) -->
-    <div class="hs" id="hs" hidden role="dialog" aria-label="Health and safety notice">
-        <h1 class="hs-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20z" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 10v5" stroke="#111" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="18" r="1.3" fill="#111"/></svg> WARNING-HEALTH AND SAFETY</h1>
-        <p id="hsLine1">BEFORE BROWSING, BE AWARE THAT LANDON HAS PLAYED A LOT OF VIDEO GAMES.</p>
-        <p>PLEASE TAKE A BREAK EVERY SO OFTEN. STRETCH. DRINK SOME WATER. PET A CAT IF ONE IS NEARBY.</p>
-        <div class="hs-press">Press <span class="a-btn">A</span> to continue.</div>
-    </div>
-
-    <!-- Channel menu -->
-    <main class="menu" id="menu">
-        <div class="grid-wrap">
-            <div class="grid" id="grid"></div>
+    <nav class="site-nav">
+        <a class="site-nav-logo" href="index">Landon's Day</a>
+        <div class="site-nav-links">
+            <a class="site-nav-link" href="marvel">Marvel</a>
+            <a class="site-nav-link" href="movies">Movies</a>
+            <a class="site-nav-link" href="rosie">Rosie</a>
+            <a class="site-nav-link active" href="games">Games</a>
+            <a class="site-nav-link" href="life">Life</a>
+            <a class="site-nav-link" href="wrestling">Wrestling</a>
         </div>
-        <div class="bar">
-            <div class="bar-body"></div>
-            <div class="cradle left"></div>
-            <div class="cradle right"></div>
-            <a class="round-btn left" href="index" aria-label="Back to Landon's Day"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" fill="currentColor"/></svg><span>Home</span></a>
-            <div class="clock" aria-live="off">
-                <div class="clock-time" id="clockTime">12<span class="colon">:</span>00<small>PM</small></div>
-                <div class="clock-date" id="clockDate">Mon 1/1</div>
+    </nav>
+
+    <main class="arcade">
+        <!-- ======== out front ======== -->
+        <header class="front">
+            <span class="neon-mini open" aria-hidden="true">OPEN LATE</span>
+            <span class="neon-mini free" aria-hidden="true">FREE PLAY<sup>*</sup></span>
+            <h1 class="neon-sign">
+                <span class="ns-script">Landon's</span>
+                <span class="ns-block" aria-label="Arcade"><span>A</span><span>R</span><span class="flicker">C</span><span>A</span><span>D</span><span>E</span></span>
+            </h1>
+            <p class="front-tag">9 machines · 1 you can play · prizes</p>
+            <p class="fine">*play is not free</p>
+        </header>
+
+        <!-- ======== player card ======== -->
+        <section class="card-row" aria-label="Player card">
+            <div class="player-card" id="playerCard">
+                <div class="pc-top"><span class="pc-brand">LDN ARCADE</span><span class="pc-kind">PLAYER CARD</span></div>
+                <div class="pc-stripe" aria-hidden="true"></div>
+                <div class="pc-main">
+                    <div class="pc-chip" aria-hidden="true"></div>
+                    <div class="pc-name"><b>LANDAY</b><span>player since 2015 · no. 0179</span></div>
+                </div>
+                <dl class="pc-stats" id="pcStats"></dl>
+                <div class="pc-foot"><span>swipe to play</span><span class="pc-holo" aria-hidden="true"></span></div>
             </div>
-            <button class="round-btn right" id="boardBtn" aria-label="Open the message board"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="dot"></span></button>
-        </div>
+            <aside class="tokens" aria-label="Token machine">
+                <div class="tk-head">TOKENS</div>
+                <div class="tk-count" id="tkCount">0000</div>
+                <div class="tk-slot" aria-hidden="true"><i></i><i></i><i></i></div>
+                <p class="tk-note">1 token = 1 hour played<br><small>tokens do not expire*</small></p>
+            </aside>
+        </section>
+
+        <!-- ======== the floor ======== -->
+        <section class="floor-wrap" aria-labelledby="floorH">
+            <div class="hang-sign"><h2 id="floorH">The Floor</h2></div>
+            <p class="aisle-note">pick a machine, drop a token in. <span class="paper-sign">NO FOOD OR DRINK NEAR THE MACHINES</span></p>
+            <div class="floor">
+                <div class="cabinets" id="cabinets"></div>
+            </div>
+        </section>
+
+        <!-- ======== the game screen ======== -->
+        <section class="play" id="play" hidden aria-label="Now playing">
+            <div class="play-bezel">
+                <div class="play-top">
+                    <button class="back-btn" id="backBtn">◀ Back to the floor</button>
+                    <div class="play-marquee" id="playMarquee"></div>
+                    <span class="play-p1">1P</span>
+                </div>
+                <div class="play-screen">
+                    <div class="play-hero" id="playHero"></div>
+                    <div class="channel-screen" id="ch-rosie" hidden></div>
+                    <div class="channel-screen" id="ch-rivals" data-theme="rivals" hidden></div>
+                    <div class="channel-screen" id="ch-steam" data-theme="steam" hidden></div>
+                    <div class="channel-screen" id="ch-hypixel" data-theme="hypixel" hidden></div>
+                    <div class="channel-screen" id="ch-overwatch" data-theme="overwatch" hidden></div>
+                    <div class="channel-screen" id="ch-realm" data-theme="realm" hidden></div>
+                    <div class="channel-screen" id="ch-wwe" hidden></div>
+                    <div class="channel-screen" id="ch-gta" hidden></div>
+                    <div class="channel-screen" id="ch-horror" hidden></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======== high scores ======== -->
+        <section class="scores-wrap" aria-labelledby="scoresH">
+            <div class="hang-sign"><h2 id="scoresH">High Scores</h2></div>
+            <p class="aisle-note">most played on Steam. score = hours.</p>
+            <div class="hiscore">
+                <div class="hs-title">— TODAY'S BEST —</div>
+                <ol class="hs-list" id="hsList"></ol>
+                <div class="hs-foot"><span>CREDITS 99</span><span class="blink">PUSH START</span></div>
+            </div>
+        </section>
+
+        <!-- ======== achievement wall ======== -->
+        <section class="ach-wrap" aria-labelledby="achH" hidden>
+            <div class="hang-sign"><h2 id="achH">Achievement Wall</h2></div>
+            <p class="aisle-note">every Steam achievement I've unlocked, and the ones almost nobody gets.</p>
+            <div class="ach-wall" id="achWall"></div>
+        </section>
+
+        <!-- ======== ticket machine ======== -->
+        <section class="tix-wrap" aria-labelledby="tixH" hidden>
+            <div class="hang-sign"><h2 id="tixH">Ticket Machine</h2></div>
+            <p class="aisle-note">every year I've been unlocking things. press a year to print its receipt.</p>
+            <div class="tix">
+                <div class="tix-machine">
+                    <h3>Achievements per year</h3>
+                    <div class="tix-bars" id="tixBars"></div>
+                    <p class="fine" id="tixNote"></p>
+                </div>
+                <div class="tix-goty">
+                    <h3>Game of the year, by unlocks</h3>
+                    <ol id="tixTop"></ol>
+                </div>
+                <div class="tix-out">
+                    <div class="tix-slot" aria-hidden="true"><span>RECEIPT</span></div>
+                    <div class="receipt" id="receipt" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======== prize counter ======== -->
+        <section class="prizes-wrap" aria-labelledby="prizesH">
+            <div class="hang-sign"><h2 id="prizesH">Prize Counter</h2></div>
+            <p class="aisle-note">everything here was won fair and square. prices in tickets.</p>
+            <div class="case">
+                <div class="case-glass" aria-hidden="true"></div>
+                <div class="shelf-label">Lord Heroes · Marvel Rivals</div>
+                <div class="shelf" id="shelfLords"></div>
+                <div class="shelf-label">Trophies</div>
+                <div class="shelf" id="shelfTrophies"></div>
+                <div class="shelf-label">Overwatch Mains</div>
+                <div class="shelf" id="shelfMains"></div>
+            </div>
+            <p class="fine center">no refunds on prizes. please do not tap on the glass.</p>
+        </section>
     </main>
 
-    <!-- Channel preview -->
-    <div class="preview" id="preview" hidden role="dialog" aria-label="Channel preview">
-        <div class="banner" id="banner"></div>
-        <div class="preview-buttons">
-            <button class="pill" id="backToMenu">Menu</button>
-            <button class="pill" id="startChannel">Start</button>
-        </div>
-    </div>
-
-    <!-- Channels (filled in by games-channels.js on first open) -->
-    <section class="channel-screen" id="ch-rivals" data-theme="rivals" hidden aria-label="Marvel Rivals channel"></section>
-    <section class="channel-screen" id="ch-steam" data-theme="steam" hidden aria-label="Steam channel"></section>
-    <section class="channel-screen" id="ch-hypixel" data-theme="hypixel" hidden aria-label="Hypixel channel"></section>
-    <section class="channel-screen" id="ch-realm" data-theme="realm" hidden aria-label="Our Realm channel"></section>
-    <section class="channel-screen" id="ch-overwatch" data-theme="overwatch" hidden aria-label="Overwatch channel"></section>
-
-    <button class="home-btn" id="homeBtn" hidden aria-label="Open the HOME Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" fill="currentColor"/></svg><span>HOME</span></button>
-
-    <!-- HOME Menu -->
-    <div class="home-menu" id="homeMenu" hidden role="dialog" aria-label="HOME Menu">
-        <div class="hm-top">
-            <span class="hm-title">HOME Menu</span>
-            <button class="hm-close" id="hmClose">✕ Close</button>
-        </div>
-        <div class="hm-middle">
-            <button class="hm-big" id="hmChannels">Channels</button>
-            <a class="hm-big" href="index" style="display:flex;align-items:center;justify-content:center;text-decoration:none;">Landon's Day</a>
-        </div>
-        <div class="hm-bottom">
-            <div class="remote"><span class="p">P1</span><span class="batt"><i></i><i></i><i></i><i></i></span></div>
-        </div>
-    </div>
-
-    <!-- Message Board -->
-    <div class="board" id="board" hidden role="dialog" aria-label="Message board">
-        <div class="board-head">
-            <div class="board-date"><b id="boardDay">1</b><span id="boardMonth">January</span></div>
-            <button class="pill" id="boardBack" style="min-width:160px;">Back</button>
-        </div>
-        <div class="board-list" id="boardList"></div>
-    </div>
-
-    <div class="fader" id="fader"></div>
+    <footer>
+        <p>&copy; 2026 Landon's Day. All rights reserved.</p>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/skinview3d@3.4.1/bundles/skinview3d.bundle.js"></script>
     <script src="./assets/js/games-data.js"></script>
     <script src="./assets/js/games-channels.js"></script>
-    <script src="./assets/js/wii-menu.js"></script>
+    <script src="./assets/js/zoomies.js"></script>
+    <script src="./assets/js/arcade.js"></script>
 </body>
 </html>

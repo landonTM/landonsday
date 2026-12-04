@@ -1,0 +1,3520 @@
+{
+ "last_updated": "December 4, 2026",
+ "steamid": "76561198185390725",
+ "total_unlocked": 1191,
+ "total_possible": 6364,
+ "undated": 1,
+ "games_with_achievements": 100,
+ "perfect": [
+  "LEGO® MARVEL Super Heroes"
+ ],
+ "rarest": [
+  {
+   "game": "Overwatch®",
+   "appid": 2357570,
+   "name": "Clean Getaway",
+   "desc": "Complete Retribution (Story) on Expert difficulty with no incapacitations.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2357570/f8924fdd7651a6080ee3b2476fe2f75107f89bf3.jpg",
+   "ts": 1691717985,
+   "global": 0.3
+  },
+  {
+   "game": "Overwatch®",
+   "appid": 2357570,
+   "name": "Unscathed",
+   "desc": "Win Junkenstein Endless on Hard difficulty with no damage to the door.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2357570/3231f1ea99b999f7de7eb9ddb6fff4ece7de1534.jpg",
+   "ts": 1691717985,
+   "global": 0.6
+  },
+  {
+   "game": "WWE 2K24",
+   "appid": 2315690,
+   "name": "Rise Through the Ranks",
+   "desc": "Earn a Leaderboard Reward from a Ranked Play Season in MyFACTION.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2315690/49b39f431e57fa0592ce8b68b14b0148c19e6177.jpg",
+   "ts": 1715732690,
+   "global": 1.0
+  },
+  {
+   "game": "WWE 2K23",
+   "appid": 1942660,
+   "name": "Faction Wars Champion",
+   "desc": "Win 100 Faction Wars Matches in MyFACTION.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1942660/c956383ee3041264b1055adb62383ddbdc1f8607.jpg",
+   "ts": 1707012221,
+   "global": 1.0
+  },
+  {
+   "game": "WWE 2K22",
+   "appid": 1255630,
+   "name": "Chapter and Verse",
+   "desc": "Complete a Proving Grounds Chapter in MyFACTION.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1255630/bcd8a8c7d23c1c31f88f37eee320c41166264360.jpg",
+   "ts": 1648621208,
+   "global": 1.2
+  },
+  {
+   "game": "WWE 2K24",
+   "appid": 2315690,
+   "name": "True Resilience",
+   "desc": "Win a Normal 1-On-1 match after kicking out of a Super finisher on Legend (Play Mode vs AI).",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2315690/0bca2e9b37665b0dac1177672b46d668e358d06e.jpg",
+   "ts": 1738341734,
+   "global": 1.4
+  },
+  {
+   "game": "WWE 2K23",
+   "appid": 1942660,
+   "name": "Never Felt More A-LIVE",
+   "desc": "Win 10 LIVE Events in MyFACTION.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1942660/ade68e9f1fb92f665d82e42860401a9b012770bf.jpg",
+   "ts": 1703693234,
+   "global": 1.9
+  },
+  {
+   "game": "WWE 2K22",
+   "appid": 1255630,
+   "name": "One Small Step",
+   "desc": "Win 10 Faction Wars Matches in MyFACTION.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1255630/f37a5ccea1ea760df17b4ac3d477856657ec73cf.jpg",
+   "ts": 1648665207,
+   "global": 2.7
+  },
+  {
+   "game": "WWE 2K20",
+   "appid": 1015500,
+   "name": "A Fighter",
+   "desc": "2K CENTRAL TOWERS: Clear Roman Reigns' Tower",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1015500/078302e53fa4f0683167789cfa326b040bc77f4a.jpg",
+   "ts": 1635029583,
+   "global": 3.0
+  },
+  {
+   "game": "Clicker Heroes",
+   "appid": 363970,
+   "name": "Resuscitator",
+   "desc": "Revive 25 Mercenaries",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/363970/55f6cb1eb015dfc75088d9e9ab275966d08174f6.jpg",
+   "ts": 1512513546,
+   "global": 4.0
+  },
+  {
+   "game": "Clicker Heroes",
+   "appid": 363970,
+   "name": "Traitor",
+   "desc": "Acquire 500 Ancient Souls",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/363970/681734ffb877833a7b8552aa7685c6d77c3efed6.jpg",
+   "ts": 1512513546,
+   "global": 4.2
+  },
+  {
+   "game": "Minecraft Dungeons",
+   "appid": 1672970,
+   "name": "Turn the Tide",
+   "desc": "Complete Abyssal Monument on Apocalypse difficulty.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1672970/969f6ff1d7b8e4e5f4089cb6b5042d8e17f449dd.jpg",
+   "ts": 1763921807,
+   "global": 4.2
+  },
+  {
+   "game": "Marvel Rivals",
+   "appid": 2767030,
+   "name": "God of Treachery",
+   "desc": "As Loki, land one KO by stabbing from behind.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2767030/08ecc436da256b03a25484b63334ff1669975eb1.jpg",
+   "ts": 1768529739,
+   "global": 4.6
+  },
+  {
+   "game": "Minecraft Dungeons",
+   "appid": 1672970,
+   "name": "Post Post-Apocalypse",
+   "desc": "Complete Obsidian Pinnacle on Apocalypse Plus 5 difficulty.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1672970/ed0dff6b13815095b04f13ba4b2ee7c50f34a959.jpg",
+   "ts": 1763921807,
+   "global": 5.0
+  },
+  {
+   "game": "Marvel Rivals",
+   "appid": 2767030,
+   "name": "Hot & Trending",
+   "desc": "As Human Torch, land 3 KOs with a single use of Supernova.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2767030/d88b850a5c157bdb5244fc13d2b91abffc113c95.jpg",
+   "ts": 1757727895,
+   "global": 5.3
+  }
+ ],
+ "recent": [
+  {
+   "game": "Minecraft Dungeons II",
+   "appid": 1912410,
+   "name": "Defender of Dimensions",
+   "desc": "Save the Overworld and the Sift.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1912410/d3bde4df2d82e09728216341d549a5fcca3514e6.jpg",
+   "ts": 1790837556,
+   "global": 26.6
+  },
+  {
+   "game": "Marvel Rivals",
+   "appid": 2767030,
+   "name": "Smoke Screen",
+   "desc": "As the Punisher, land 3 KOs amidst the smoke of Scourge Grenade in a single game.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2767030/a9acd0138240c9b77d02ce47032ee46a6d50e739.jpg",
+   "ts": 1790126022,
+   "global": 5.5
+  },
+  {
+   "game": "Marvel’s Spider-Man Remastered",
+   "appid": 1817070,
+   "name": "Knocking Down Kingpin",
+   "desc": "Defeat Fisk",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1817070/aaccffae0fb7e685b910a46340a13149dd9bd9bb.jpg",
+   "ts": 1790022529,
+   "global": 90.2
+  },
+  {
+   "game": "LEGO® MARVEL Super Heroes",
+   "appid": 249130,
+   "name": "You Win a No-Prize!",
+   "desc": "Complete game 100% (Single Player)",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/249130/b78ed96e4b36caaa1dd08016d3bcb275c7fdfb06.jpg",
+   "ts": 1789072430,
+   "global": 7.4
+  },
+  {
+   "game": "Dispatch",
+   "appid": 2592160,
+   "name": "\"Muuuuurrrdaaaaah!\"",
+   "desc": "Chose the Path of Vengeance",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2592160/b8e36bd84b9d67610883057e4fbf02cf37586516.jpg",
+   "ts": 1785618715,
+   "global": 27.0
+  },
+  {
+   "game": "Balatro",
+   "appid": 2379780,
+   "name": "Royale",
+   "desc": "Play a Royal Flush",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2379780/f96657ac51a7cfb76a0afbb92362593d1d7e2c3f.jpg",
+   "ts": 1774921677,
+   "global": 62.9
+  },
+  {
+   "game": "Phasmophobia",
+   "appid": 739630,
+   "name": "Wraith Discovered",
+   "desc": "Successfully identify your first Wraith and survive",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/739630/f71d6b5fbc77a9cd18eacccf817141821a185e02.jpg",
+   "ts": 1770330705,
+   "global": 22.0
+  },
+  {
+   "game": "Dead by Daylight",
+   "appid": 381210,
+   "name": "Whiffing to Success",
+   "desc": "In public matches, cause the killer to miss an attack before taking a vault, 50 times.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/381210/ef2354cd5e74cdea2cac4a1d47cd3d031e8d3fec.jpg",
+   "ts": 1768522836,
+   "global": 13.6
+  },
+  {
+   "game": "Grand Theft Auto V Enhanced",
+   "appid": 3240220,
+   "name": "Decorated",
+   "desc": "GTA Online: Earn 30 Platinum Awards.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3240220/dd71aa8b6617cb7ddba275a39be75ed9c7e46d2c.jpg",
+   "ts": 1765853798,
+   "global": 28.6
+  },
+  {
+   "game": "Minecraft Dungeons",
+   "appid": 1672970,
+   "name": "How Does It All Fit?",
+   "desc": "Store 50 items in the Storage Chest.",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1672970/9683b67cb4f559fbd61af8cacaa127d23cad61d9.jpg",
+   "ts": 1763925564,
+   "global": 15.6
+  },
+  {
+   "game": "PowerWash Simulator 2",
+   "appid": 2968420,
+   "name": "High Pressure",
+   "desc": "Complete a wash task while abseiling",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2968420/f76de68fa490e7bc7628607bbcbddc069dd3234a.jpg",
+   "ts": 1761852869,
+   "global": 73.0
+  },
+  {
+   "game": "The Jackbox Party Pack 11",
+   "appid": 3364070,
+   "name": "Legends of Trivia: Ogre the Hill",
+   "desc": "Complete Guessing Grove",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3364070/7fb163beaa22ec28e6244d7c1de891b6b9269cf7.jpg",
+   "ts": 1761278904,
+   "global": 62.2
+  },
+  {
+   "game": "Clicker Heroes",
+   "appid": 363970,
+   "name": "Transcendent Zone Warrior",
+   "desc": "Beat Zone 5000 After Transcension",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/363970/bf32a5011d34b5d36a5a623e54142f391c986a20.jpg",
+   "ts": 1754355504,
+   "global": 7.3
+  },
+  {
+   "game": "PowerWash Simulator",
+   "appid": 1290000,
+   "name": "Side Hustle",
+   "desc": "Complete a Bonus Job",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1290000/f3e096083606d0b3d17a2b95a4f0f7da97d3c44d.jpg",
+   "ts": 1750719828,
+   "global": 32.5
+  },
+  {
+   "game": "The Jackbox Party Pack 10",
+   "appid": 2216830,
+   "name": "FixyText: Pump It Up",
+   "desc": "Boost a vote by selecting a word twice",
+   "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2216830/883929139b736598e6db32ea4a785a4907271e74.jpg",
+   "ts": 1743138495,
+   "global": 46.4
+  }
+ ],
+ "years": [
+  {
+   "year": 2015,
+   "count": 1,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "synced": [],
+   "games": [
+    {
+     "name": "Goat Simulator",
+     "count": 1
+    }
+   ],
+   "best_day": {
+    "date": "2015-09-27",
+    "count": 1
+   },
+   "rarest": [
+    {
+     "game": "Goat Simulator",
+     "appid": 265930,
+     "name": "Angel Goat",
+     "desc": "Do no evil.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/265930/761d4d1b6ac541b840a5a7cd619d637ae7076a72.jpg",
+     "ts": 1443382431,
+     "global": 52.1
+    }
+   ],
+   "first": {
+    "game": "Goat Simulator",
+    "appid": 265930,
+    "name": "Angel Goat",
+    "desc": "Do no evil.",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/265930/761d4d1b6ac541b840a5a7cd619d637ae7076a72.jpg",
+    "ts": 1443382431,
+    "global": 52.1
+   },
+   "last": {
+    "game": "Goat Simulator",
+    "appid": 265930,
+    "name": "Angel Goat",
+    "desc": "Do no evil.",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/265930/761d4d1b6ac541b840a5a7cd619d637ae7076a72.jpg",
+    "ts": 1443382431,
+    "global": 52.1
+   }
+  },
+  {
+   "year": 2016,
+   "count": 0,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "synced": [],
+   "games": [],
+   "best_day": null,
+   "rarest": [],
+   "first": null,
+   "last": null
+  },
+  {
+   "year": 2017,
+   "count": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    12
+   ],
+   "synced": [
+    {
+     "name": "Clicker Heroes",
+     "count": 46
+    }
+   ],
+   "games": [
+    {
+     "name": "Clicker Heroes",
+     "count": 12
+    }
+   ],
+   "best_day": {
+    "date": "2017-12-03",
+    "count": 11
+   },
+   "rarest": [
+    {
+     "game": "Clicker Heroes",
+     "appid": 363970,
+     "name": "Team Leader",
+     "desc": "Have 5 Mercenaries",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/363970/55f6cb1eb015dfc75088d9e9ab275966d08174f6.jpg",
+     "ts": 1512517058,
+     "global": 23.4
+    }
+   ],
+   "first": {
+    "game": "Clicker Heroes",
+    "appid": 363970,
+    "name": "Proficient Clicking",
+    "desc": "Click 1,000 times",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/363970/cde6bd3f0af86b328f7aaca8ad5c4b2bd5d2e952.jpg",
+    "ts": 1512333511,
+    "global": 89.4
+   },
+   "last": {
+    "game": "Clicker Heroes",
+    "appid": 363970,
+    "name": "Team Leader",
+    "desc": "Have 5 Mercenaries",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/363970/55f6cb1eb015dfc75088d9e9ab275966d08174f6.jpg",
+    "ts": 1512517058,
+    "global": 23.4
+   }
+  },
+  {
+   "year": 2018,
+   "count": 0,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "synced": [],
+   "games": [],
+   "best_day": null,
+   "rarest": [],
+   "first": null,
+   "last": null
+  },
+  {
+   "year": 2019,
+   "count": 2,
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "synced": [],
+   "games": [
+    {
+     "name": "Rocket League",
+     "count": 1
+    },
+    {
+     "name": "Destiny 2",
+     "count": 1
+    }
+   ],
+   "best_day": {
+    "date": "2019-01-28",
+    "count": 1
+   },
+   "rarest": [
+    {
+     "game": "Destiny 2",
+     "appid": 1085660,
+     "name": "Zavala's Lieutenant",
+     "desc": "Acquire each Titan subclass.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/c4b32b8cc89ee429acd52cada5520af99fd253e9.jpg",
+     "ts": 1570061673,
+     "global": 24.0
+    },
+    {
+     "game": "Rocket League",
+     "appid": 252950,
+     "name": "Know the Drill",
+     "desc": "Complete a Practice Drill",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/252950/44f63dd8f08d7692d5528c3a8831ea3b171140f0.jpg",
+     "ts": 1548716210,
+     "global": 49.8
+    }
+   ],
+   "first": {
+    "game": "Rocket League",
+    "appid": 252950,
+    "name": "Know the Drill",
+    "desc": "Complete a Practice Drill",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/252950/44f63dd8f08d7692d5528c3a8831ea3b171140f0.jpg",
+    "ts": 1548716210,
+    "global": 49.8
+   },
+   "last": {
+    "game": "Destiny 2",
+    "appid": 1085660,
+    "name": "Zavala's Lieutenant",
+    "desc": "Acquire each Titan subclass.",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/c4b32b8cc89ee429acd52cada5520af99fd253e9.jpg",
+    "ts": 1570061673,
+    "global": 24.0
+   }
+  },
+  {
+   "year": 2020,
+   "count": 51,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    12,
+    2,
+    20,
+    9
+   ],
+   "synced": [],
+   "games": [
+    {
+     "name": "Dead by Daylight",
+     "count": 38
+    },
+    {
+     "name": "WWE 2K BATTLEGROUNDS",
+     "count": 6
+    },
+    {
+     "name": "Marvel's Avengers - The Definitive Edition",
+     "count": 5
+    },
+    {
+     "name": "Fallout Shelter",
+     "count": 1
+    },
+    {
+     "name": "Brawlhalla",
+     "count": 1
+    }
+   ],
+   "best_day": {
+    "date": "2020-11-07",
+    "count": 5
+   },
+   "rarest": [
+    {
+     "game": "Dead by Daylight",
+     "appid": 381210,
+     "name": "The Key to Escape",
+     "desc": "Escape through the Hatch using a Key in a public match.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/381210/bcafb3d3833ca11106a5a7d9ac476897619ba83d.jpg",
+     "ts": 1606551914,
+     "global": 7.2
+    },
+    {
+     "game": "WWE 2K BATTLEGROUNDS",
+     "appid": 1142100,
+     "name": "Nothing personal",
+     "desc": "Perform 20 taunts",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1142100/40bf89b1139eb4af9aa182ae437562286bd724f4.jpg",
+     "ts": 1606190937,
+     "global": 10.3
+    },
+    {
+     "game": "Marvel's Avengers - The Definitive Edition",
+     "appid": 997070,
+     "name": "Lost But Not Forgotten",
+     "desc": "Discover the location of the Chimera",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/997070/f2b3e142a3786c0390d2867c6d1d1fe511214d06.jpg",
+     "ts": 1609394144,
+     "global": 56.8
+    }
+   ],
+   "first": {
+    "game": "Dead by Daylight",
+    "appid": 381210,
+    "name": "Zealous",
+    "desc": "In a public match, get more than 8K blood points in one scoring category.",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/381210/441bc9852d3d337655ec37db79394b14109f7488.jpg",
+    "ts": 1597887315,
+    "global": 60.4
+   },
+   "last": {
+    "game": "Marvel's Avengers - The Definitive Edition",
+    "appid": 997070,
+    "name": "Lost But Not Forgotten",
+    "desc": "Discover the location of the Chimera",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/997070/f2b3e142a3786c0390d2867c6d1d1fe511214d06.jpg",
+    "ts": 1609394144,
+    "global": 56.8
+   }
+  },
+  {
+   "year": 2021,
+   "count": 95,
+   "months": [
+    31,
+    6,
+    3,
+    5,
+    9,
+    16,
+    16,
+    0,
+    0,
+    3,
+    4,
+    2
+   ],
+   "synced": [],
+   "games": [
+    {
+     "name": "Infectonator 3: Apocalypse",
+     "count": 34
+    },
+    {
+     "name": "WWE 2K20",
+     "count": 11
+    },
+    {
+     "name": "WWE 2K19",
+     "count": 8
+    },
+    {
+     "name": "Dead by Daylight",
+     "count": 7
+    },
+    {
+     "name": "Grand Theft Auto V Legacy",
+     "count": 7
+    },
+    {
+     "name": "Wallpaper Engine",
+     "count": 5
+    },
+    {
+     "name": "Apex Legends",
+     "count": 5
+    },
+    {
+     "name": "Knockout City™",
+     "count": 5
+    },
+    {
+     "name": "Police Simulator: Patrol Officers",
+     "count": 4
+    },
+    {
+     "name": "It Takes Two",
+     "count": 3
+    },
+    {
+     "name": "Stardew Valley",
+     "count": 2
+    },
+    {
+     "name": "AdVenture Capitalist",
+     "count": 2
+    },
+    {
+     "name": "Marvel's Avengers - The Definitive Edition",
+     "count": 1
+    },
+    {
+     "name": "THE GAME OF LIFE ",
+     "count": 1
+    }
+   ],
+   "best_day": {
+    "date": "2021-01-17",
+    "count": 28
+   },
+   "rarest": [
+    {
+     "game": "WWE 2K20",
+     "appid": 1015500,
+     "name": "A Fighter",
+     "desc": "2K CENTRAL TOWERS: Clear Roman Reigns' Tower",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1015500/078302e53fa4f0683167789cfa326b040bc77f4a.jpg",
+     "ts": 1635029583,
+     "global": 3.0
+    },
+    {
+     "game": "WWE 2K19",
+     "appid": 817130,
+     "name": "Stepping Stone",
+     "desc": "2K TOWERS: Complete one Tower.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/817130/e28c04dd7f292080092b41f2b8763d1a99e076c9.jpg",
+     "ts": 1624262955,
+     "global": 9.6
+    },
+    {
+     "game": "Dead by Daylight",
+     "appid": 381210,
+     "name": "Mad House",
+     "desc": "In a public match, bring the 4 survivors to insanity Tier 3 at least once in the same match.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/381210/dba8ad355c205fee83c2a0b1135a3a9028c667dc.jpg",
+     "ts": 1637705545,
+     "global": 9.7
+    }
+   ],
+   "first": {
+    "game": "Infectonator 3: Apocalypse",
+    "appid": 666570,
+    "name": "First Blood",
+    "desc": "Kill 1 Human",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/666570/15b11a5821cd6322e8b3d7d319519bbd9cc6709a.jpg",
+    "ts": 1610921937,
+    "global": 97.4
+   },
+   "last": {
+    "game": "Dead by Daylight",
+    "appid": 381210,
+    "name": "Close Shave",
+    "desc": "Dodge basic attacks or projectiles 100 times in public matches.",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/381210/3d3d55da65f32cf7d765907eca929245c5cd3c78.jpg",
+    "ts": 1640111357,
+    "global": 27.0
+   }
+  },
+  {
+   "year": 2022,
+   "count": 114,
+   "months": [
+    14,
+    1,
+    50,
+    6,
+    0,
+    0,
+    10,
+    11,
+    2,
+    4,
+    16,
+    0
+   ],
+   "synced": [
+    {
+     "name": "Idle Slayer – Incremental RPG",
+     "count": 338
+    }
+   ],
+   "games": [
+    {
+     "name": "WWE 2K22",
+     "count": 50
+    },
+    {
+     "name": "MultiVersus",
+     "count": 13
+    },
+    {
+     "name": "The Past Within",
+     "count": 10
+    },
+    {
+     "name": "Among Us",
+     "count": 9
+    },
+    {
+     "name": "Stray",
+     "count": 6
+    },
+    {
+     "name": "WWE 2K20",
+     "count": 5
+    },
+    {
+     "name": "Dead by Daylight",
+     "count": 5
+    },
+    {
+     "name": "Keep Talking and Nobody Explodes",
+     "count": 4
+    },
+    {
+     "name": "Idle Slayer – Incremental RPG",
+     "count": 4
+    },
+    {
+     "name": "Aimlabs",
+     "count": 3
+    },
+    {
+     "name": "Inside the Backrooms",
+     "count": 2
+    },
+    {
+     "name": "Grand Theft Auto V Legacy",
+     "count": 2
+    },
+    {
+     "name": "AdVenture Capitalist",
+     "count": 1
+    }
+   ],
+   "best_day": {
+    "date": "2022-03-08",
+    "count": 16
+   },
+   "rarest": [
+    {
+     "game": "WWE 2K22",
+     "appid": 1255630,
+     "name": "Chapter and Verse",
+     "desc": "Complete a Proving Grounds Chapter in MyFACTION.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1255630/bcd8a8c7d23c1c31f88f37eee320c41166264360.jpg",
+     "ts": 1648621208,
+     "global": 1.2
+    },
+    {
+     "game": "WWE 2K20",
+     "appid": 1015500,
+     "name": "End Game",
+     "desc": "Win a Royal Rumble as entrant #1 or #2 against AI.(PLAY mode against A.I.)",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1015500/39a21fec7610122ed09e4b1160a0813fc2af802d.jpg",
+     "ts": 1643482631,
+     "global": 5.3
+    },
+    {
+     "game": "Aimlabs",
+     "appid": 714010,
+     "name": "Ninjashot Noob",
+     "desc": "Played Ninjashot 1 Time",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/714010/3d03bc69280aab1d2517cb6b1f1e6d1bde9f996b.jpg",
+     "ts": 1650263324,
+     "global": 6.2
+    }
+   ],
+   "first": {
+    "game": "AdVenture Capitalist",
+    "appid": 346900,
+    "name": "The Big Hundsky!",
+    "desc": "Buy 100 of Everything on Earth",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/346900/040e620af8ae797c4caad533c948b795cf19324c.jpg",
+    "ts": 1642132813,
+    "global": 50.3
+   },
+   "last": {
+    "game": "Stray",
+    "appid": 1332010,
+    "name": "Cat-a-Pult",
+    "desc": "Jump 500 times.",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1332010/2518f9bc02ec621dbc37638da897dc1b9c1a820e.jpg",
+    "ts": 1669362513,
+    "global": 64.7
+   }
+  },
+  {
+   "year": 2023,
+   "count": 75,
+   "months": [
+    14,
+    4,
+    9,
+    4,
+    2,
+    10,
+    0,
+    0,
+    8,
+    7,
+    11,
+    6
+   ],
+   "synced": [
+    {
+     "name": "Overwatch®",
+     "count": 139
+    }
+   ],
+   "games": [
+    {
+     "name": "WWE 2K23",
+     "count": 22
+    },
+    {
+     "name": "Plague Inc: Evolved",
+     "count": 12
+    },
+    {
+     "name": "Phasmophobia",
+     "count": 10
+    },
+    {
+     "name": "Clue/Cluedo: Classic Edition",
+     "count": 8
+    },
+    {
+     "name": "Unpacking",
+     "count": 7
+    },
+    {
+     "name": "Idle Slayer – Incremental RPG",
+     "count": 5
+    },
+    {
+     "name": "Among Us",
+     "count": 4
+    },
+    {
+     "name": "Demonologist",
+     "count": 2
+    },
+    {
+     "name": "THE GAME OF LIFE ",
+     "count": 2
+    },
+    {
+     "name": "Grand Theft Auto V Legacy",
+     "count": 2
+    },
+    {
+     "name": "Dead by Daylight",
+     "count": 1
+    }
+   ],
+   "best_day": {
+    "date": "2023-01-02",
+    "count": 12
+   },
+   "rarest": [
+    {
+     "game": "WWE 2K23",
+     "appid": 1942660,
+     "name": "Chapter and Verse",
+     "desc": "Complete a Proving Grounds Chapter in MyFACTION.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1942660/3624006bc9f82eec2b839db89cabccd2a49e77a3.jpg",
+     "ts": 1694448427,
+     "global": 1.5
+    },
+    {
+     "game": "Among Us",
+     "appid": 945360,
+     "name": "WATCH ME SCAN",
+     "desc": "Get killed during a medbay scan",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/945360/bf78b9db17985ba127345ac32258f3116ed7ec00.jpg",
+     "ts": 1700033309,
+     "global": 7.3
+    },
+    {
+     "game": "Phasmophobia",
+     "appid": 739630,
+     "name": "Professional",
+     "desc": "Complete 50 contracts",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/739630/29b991089b39f5bbce4f1bae45bf8dfc09578915.jpg",
+     "ts": 1701396733,
+     "global": 15.8
+    }
+   ],
+   "first": {
+    "game": "Plague Inc: Evolved",
+    "appid": 246620,
+    "name": "I will find you",
+    "desc": "Investigate a new disease outbreak",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/246620/ae8aa74d64bfddb49e45ef78b318d63c574d5fa2.jpg",
+    "ts": 1672651613,
+    "global": 50.9
+   },
+   "last": {
+    "game": "WWE 2K23",
+    "appid": 1942660,
+    "name": "Never Felt More A-LIVE",
+    "desc": "Win 10 LIVE Events in MyFACTION.",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1942660/ade68e9f1fb92f665d82e42860401a9b012770bf.jpg",
+    "ts": 1703693234,
+    "global": 1.9
+   }
+  },
+  {
+   "year": 2024,
+   "count": 65,
+   "months": [
+    4,
+    7,
+    22,
+    2,
+    3,
+    1,
+    1,
+    0,
+    3,
+    0,
+    8,
+    14
+   ],
+   "synced": [],
+   "games": [
+    {
+     "name": "WWE 2K24",
+     "count": 28
+    },
+    {
+     "name": "Marvel Rivals",
+     "count": 11
+    },
+    {
+     "name": "WWE 2K23",
+     "count": 9
+    },
+    {
+     "name": "Hogwarts Legacy",
+     "count": 6
+    },
+    {
+     "name": "Phasmophobia",
+     "count": 3
+    },
+    {
+     "name": "LEGO® MARVEL's Avengers",
+     "count": 2
+    },
+    {
+     "name": "Harry Potter: Quidditch Champions",
+     "count": 2
+    },
+    {
+     "name": "Keep Talking and Nobody Explodes",
+     "count": 1
+    },
+    {
+     "name": "Among Us",
+     "count": 1
+    },
+    {
+     "name": "Just Die Already",
+     "count": 1
+    },
+    {
+     "name": "PowerWash Simulator",
+     "count": 1
+    }
+   ],
+   "best_day": {
+    "date": "2024-03-05",
+    "count": 10
+   },
+   "rarest": [
+    {
+     "game": "WWE 2K23",
+     "appid": 1942660,
+     "name": "Faction Wars Champion",
+     "desc": "Win 100 Faction Wars Matches in MyFACTION.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1942660/c956383ee3041264b1055adb62383ddbdc1f8607.jpg",
+     "ts": 1707012221,
+     "global": 1.0
+    },
+    {
+     "game": "WWE 2K24",
+     "appid": 2315690,
+     "name": "Rise Through the Ranks",
+     "desc": "Earn a Leaderboard Reward from a Ranked Play Season in MyFACTION.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2315690/49b39f431e57fa0592ce8b68b14b0148c19e6177.jpg",
+     "ts": 1715732690,
+     "global": 1.0
+    },
+    {
+     "game": "Among Us",
+     "appid": 945360,
+     "name": "HIDDEN TALENT",
+     "desc": "Survive a Game as Crew in Hide n Seek Mode",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/945360/7428551173ce6c4ba93f2b0c7acd226ce208e18a.jpg",
+     "ts": 1706497262,
+     "global": 9.7
+    }
+   ],
+   "first": {
+    "game": "WWE 2K23",
+    "appid": 1942660,
+    "name": "Loyalty Confirmed",
+    "desc": "Earn a Loyalty Reward in MyFACTION.",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1942660/404a1caa4816be48849ecd53233b34ca0c96109e.jpg",
+    "ts": 1705189485,
+    "global": 3.9
+   },
+   "last": {
+    "game": "Marvel Rivals",
+    "appid": 2767030,
+    "name": "Deadly Bites",
+    "desc": "As Black Widow, land 3 KOs with critical hits in a single match.",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2767030/f0b32df3834ab8b5049a8441bdfde2fd916cc1cc.jpg",
+    "ts": 1735441174,
+    "global": 11.1
+   }
+  },
+  {
+   "year": 2025,
+   "count": 106,
+   "months": [
+    9,
+    0,
+    22,
+    3,
+    4,
+    16,
+    14,
+    4,
+    9,
+    4,
+    17,
+    4
+   ],
+   "synced": [
+    {
+     "name": "Minecraft Dungeons",
+     "count": 37
+    },
+    {
+     "name": "Grand Theft Auto V Enhanced",
+     "count": 8
+    }
+   ],
+   "games": [
+    {
+     "name": "Clicker Heroes",
+     "count": 36
+    },
+    {
+     "name": "Marvel Rivals",
+     "count": 14
+    },
+    {
+     "name": "LEGO® MARVEL Super Heroes",
+     "count": 13
+    },
+    {
+     "name": "The Jackbox Party Pack 10",
+     "count": 9
+    },
+    {
+     "name": "Phasmophobia",
+     "count": 7
+    },
+    {
+     "name": "The Jackbox Party Pack 9",
+     "count": 6
+    },
+    {
+     "name": "Minecraft Dungeons",
+     "count": 5
+    },
+    {
+     "name": "Pro Wrestling Sim",
+     "count": 4
+    },
+    {
+     "name": "WWE 2K24",
+     "count": 3
+    },
+    {
+     "name": "The Jackbox Party Pack 8",
+     "count": 3
+    },
+    {
+     "name": "PowerWash Simulator 2",
+     "count": 3
+    },
+    {
+     "name": "PowerWash Simulator",
+     "count": 1
+    },
+    {
+     "name": "The Jackbox Party Pack 11",
+     "count": 1
+    },
+    {
+     "name": "Grand Theft Auto V Enhanced",
+     "count": 1
+    }
+   ],
+   "best_day": {
+    "date": "2025-03-28",
+    "count": 9
+   },
+   "rarest": [
+    {
+     "game": "WWE 2K24",
+     "appid": 2315690,
+     "name": "True Resilience",
+     "desc": "Win a Normal 1-On-1 match after kicking out of a Super finisher on Legend (Play Mode vs AI).",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2315690/0bca2e9b37665b0dac1177672b46d668e358d06e.jpg",
+     "ts": 1738341734,
+     "global": 1.4
+    },
+    {
+     "game": "Marvel Rivals",
+     "appid": 2767030,
+     "name": "Hot & Trending",
+     "desc": "As Human Torch, land 3 KOs with a single use of Supernova.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2767030/d88b850a5c157bdb5244fc13d2b91abffc113c95.jpg",
+     "ts": 1757727895,
+     "global": 5.3
+    },
+    {
+     "game": "Clicker Heroes",
+     "appid": 363970,
+     "name": "Red Tide",
+     "desc": "Complete 100 Ruby Quests",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/363970/2d546bbcb73c0b8bdf98c6b24563c5c329f5f142.jpg",
+     "ts": 1754355488,
+     "global": 7.2
+    }
+   ],
+   "first": {
+    "game": "Marvel Rivals",
+    "appid": 2767030,
+    "name": "Arm Race",
+    "desc": "As Winter Soldier, land 3 KOs with a single use of Kraken Impact.",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2767030/d973a4c1be07c70a286d2c21b28b3100ccb42b8c.jpg",
+    "ts": 1735764801,
+    "global": 14.1
+   },
+   "last": {
+    "game": "Marvel Rivals",
+    "appid": 2767030,
+    "name": "No More Strings",
+    "desc": "As Ultron, take down Avengers members 10 times.",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2767030/5f7d6fdd9a4bd96ad4774ce3a14ccdd0377a5690.jpg",
+    "ts": 1765857496,
+    "global": 8.0
+   }
+  },
+  {
+   "year": 2026,
+   "count": 101,
+   "months": [
+    25,
+    7,
+    14,
+    0,
+    1,
+    0,
+    10,
+    16,
+    18,
+    10,
+    0,
+    0
+   ],
+   "synced": [],
+   "games": [
+    {
+     "name": "LEGO® MARVEL Super Heroes",
+     "count": 32
+    },
+    {
+     "name": "Minecraft Dungeons II",
+     "count": 24
+    },
+    {
+     "name": "Dispatch",
+     "count": 16
+    },
+    {
+     "name": "Balatro",
+     "count": 14
+    },
+    {
+     "name": "Marvel Rivals",
+     "count": 11
+    },
+    {
+     "name": "Dead by Daylight",
+     "count": 2
+    },
+    {
+     "name": "Phasmophobia",
+     "count": 1
+    },
+    {
+     "name": "Marvel’s Spider-Man Remastered",
+     "count": 1
+    }
+   ],
+   "best_day": {
+    "date": "2026-08-01",
+    "count": 16
+   },
+   "rarest": [
+    {
+     "game": "Marvel Rivals",
+     "appid": 2767030,
+     "name": "God of Treachery",
+     "desc": "As Loki, land one KO by stabbing from behind.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2767030/08ecc436da256b03a25484b63334ff1669975eb1.jpg",
+     "ts": 1768529739,
+     "global": 4.6
+    },
+    {
+     "game": "LEGO® MARVEL Super Heroes",
+     "appid": 249130,
+     "name": "Alter Ego",
+     "desc": "Perform all big LEGO figure transformations",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/249130/8ea8b3c6a69e3314c095c48b6de2b91e22014a85.jpg",
+     "ts": 1785551137,
+     "global": 7.3
+    },
+    {
+     "game": "Dead by Daylight",
+     "appid": 381210,
+     "name": "Whiffing to Success",
+     "desc": "In public matches, cause the killer to miss an attack before taking a vault, 50 times.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/381210/ef2354cd5e74cdea2cac4a1d47cd3d031e8d3fec.jpg",
+     "ts": 1768522836,
+     "global": 13.6
+    }
+   ],
+   "first": {
+    "game": "LEGO® MARVEL Super Heroes",
+    "appid": 249130,
+    "name": "Doctor in the House",
+    "desc": "Complete Level 9 - Doctor in the House",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/249130/a8f78f9d61ae45908f7cf1ff333f51e6b007fbd2.jpg",
+    "ts": 1767298249,
+    "global": 37.9
+   },
+   "last": {
+    "game": "Minecraft Dungeons II",
+    "appid": 1912410,
+    "name": "Defender of Dimensions",
+    "desc": "Save the Overworld and the Sift.",
+    "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1912410/d3bde4df2d82e09728216341d549a5fcca3514e6.jpg",
+    "ts": 1790837556,
+    "global": 26.6
+   }
+  }
+ ],
+ "games": [
+  {
+   "appid": 1353300,
+   "name": "Idle Slayer – Incremental RPG",
+   "hours": 94.3,
+   "total": 651,
+   "unlocked": 347,
+   "pct": 53.3,
+   "last_unlock": 1676259016,
+   "rarest": [
+    {
+     "name": "Minion Levels VIII",
+     "desc": "Get a total of 200 Minion levels.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1353300/f1adfef98bf432ef0661f68412819e6277ae58e6.jpg",
+     "global": 14.5,
+     "ts": 1660771321
+    },
+    {
+     "name": "Minion Colonel",
+     "desc": "Get a total of 500 Missions done by your Minions.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1353300/646932fd550437c5fe3c3284b56b85ceb6db3dff.jpg",
+     "global": 16.1,
+     "ts": 1660771321
+    },
+    {
+     "name": "Spirit Speed",
+     "desc": "Pick up 100 Spirit Boost spheres.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1353300/1bf16e65c6c63fe0adaf05006266375c27db8e9a.jpg",
+     "global": 16.6,
+     "ts": 1660771321
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1353300/header.jpg"
+  },
+  {
+   "appid": 2357570,
+   "name": "Overwatch®",
+   "hours": 41.3,
+   "total": 164,
+   "unlocked": 139,
+   "pct": 84.8,
+   "last_unlock": 1691717985,
+   "rarest": [
+    {
+     "name": "Clean Getaway",
+     "desc": "Complete Retribution (Story) on Expert difficulty with no incapacitations.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2357570/f8924fdd7651a6080ee3b2476fe2f75107f89bf3.jpg",
+     "global": 0.3,
+     "ts": 1691717985
+    },
+    {
+     "name": "Unscathed",
+     "desc": "Win Junkenstein Endless on Hard difficulty with no damage to the door.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2357570/3231f1ea99b999f7de7eb9ddb6fff4ece7de1534.jpg",
+     "global": 0.6,
+     "ts": 1691717985
+    },
+    {
+     "name": "Frenzied Defense",
+     "desc": "Earn 15 saves in a game of Lúcioball Remix.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2357570/f399dba8e2d6189e7fe9a6d416c042238297a61f.jpg",
+     "global": 0.6,
+     "ts": 1691717985
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2357570/header.jpg"
+  },
+  {
+   "appid": 363970,
+   "name": "Clicker Heroes",
+   "hours": 133.2,
+   "total": 111,
+   "unlocked": 94,
+   "pct": 84.7,
+   "last_unlock": 1754355504,
+   "rarest": [
+    {
+     "name": "Resuscitator",
+     "desc": "Revive 25 Mercenaries",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/363970/55f6cb1eb015dfc75088d9e9ab275966d08174f6.jpg",
+     "global": 4.0,
+     "ts": 1512513546
+    },
+    {
+     "name": "Traitor",
+     "desc": "Acquire 500 Ancient Souls",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/363970/681734ffb877833a7b8552aa7685c6d77c3efed6.jpg",
+     "global": 4.2,
+     "ts": 1512513546
+    },
+    {
+     "name": "Exceptional Specimen",
+     "desc": "Get a Mercenary to Level 25",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/363970/c7dd2758c894d030a978bef4b71fe307b97434d2.jpg",
+     "global": 5.0,
+     "ts": 1512513546
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/363970/header.jpg"
+  },
+  {
+   "appid": 381210,
+   "name": "Dead by Daylight",
+   "hours": 121.4,
+   "total": 318,
+   "unlocked": 53,
+   "pct": 16.7,
+   "last_unlock": 1768522836,
+   "rarest": [
+    {
+     "name": "The Key to Escape",
+     "desc": "Escape through the Hatch using a Key in a public match.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/381210/bcafb3d3833ca11106a5a7d9ac476897619ba83d.jpg",
+     "global": 7.2,
+     "ts": 1606551914
+    },
+    {
+     "name": "Mad House",
+     "desc": "In a public match, bring the 4 survivors to insanity Tier 3 at least once in the same match.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/381210/dba8ad355c205fee83c2a0b1135a3a9028c667dc.jpg",
+     "global": 9.7,
+     "ts": 1637705545
+    },
+    {
+     "name": "Whiffing to Success",
+     "desc": "In public matches, cause the killer to miss an attack before taking a vault, 50 times.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/381210/ef2354cd5e74cdea2cac4a1d47cd3d031e8d3fec.jpg",
+     "global": 13.6,
+     "ts": 1768522836
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/381210/header.jpg"
+  },
+  {
+   "appid": 1255630,
+   "name": "WWE 2K22",
+   "hours": 334.0,
+   "total": 54,
+   "unlocked": 50,
+   "pct": 92.6,
+   "last_unlock": 1656720867,
+   "rarest": [
+    {
+     "name": "Faction Wars Champion",
+     "desc": "Win 100 Faction Wars Matches in MyFACTION.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1255630/1f0f6940642588f7f145f00e99b8da763cf3d5fb.jpg",
+     "global": 1.2,
+     "ts": 1649269871
+    },
+    {
+     "name": "Chapter and Verse",
+     "desc": "Complete a Proving Grounds Chapter in MyFACTION.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1255630/bcd8a8c7d23c1c31f88f37eee320c41166264360.jpg",
+     "global": 1.2,
+     "ts": 1648621208
+    },
+    {
+     "name": "One Small Step",
+     "desc": "Win 10 Faction Wars Matches in MyFACTION.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1255630/f37a5ccea1ea760df17b4ac3d477856657ec73cf.jpg",
+     "global": 2.7,
+     "ts": 1648665207
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1255630/header.jpg"
+  },
+  {
+   "appid": 249130,
+   "name": "LEGO® MARVEL Super Heroes",
+   "hours": 60.8,
+   "total": 45,
+   "unlocked": 45,
+   "pct": 100.0,
+   "last_unlock": 1789072430,
+   "rarest": [
+    {
+     "name": "Alter Ego",
+     "desc": "Perform all big LEGO figure transformations",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/249130/8ea8b3c6a69e3314c095c48b6de2b91e22014a85.jpg",
+     "global": 7.3,
+     "ts": 1785551137
+    },
+    {
+     "name": "You Win a No-Prize!",
+     "desc": "Complete game 100% (Single Player)",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/249130/b78ed96e4b36caaa1dd08016d3bcb275c7fdfb06.jpg",
+     "global": 7.4,
+     "ts": 1789072430
+    },
+    {
+     "name": "Menace of Magneto",
+     "desc": "Drive to the Baxter Building as Magneto in the Magneto Mobile",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/249130/86d6150ab14ad0c7ec9a1fd6f230ba84215c3991.jpg",
+     "global": 7.5,
+     "ts": 1770005381
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/249130/header.jpg"
+  },
+  {
+   "appid": 1672970,
+   "name": "Minecraft Dungeons",
+   "hours": 4.1,
+   "total": 104,
+   "unlocked": 42,
+   "pct": 40.4,
+   "last_unlock": 1763925564,
+   "rarest": [
+    {
+     "name": "Turn the Tide",
+     "desc": "Complete Abyssal Monument on Apocalypse difficulty.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1672970/969f6ff1d7b8e4e5f4089cb6b5042d8e17f449dd.jpg",
+     "global": 4.2,
+     "ts": 1763921807
+    },
+    {
+     "name": "Post Post-Apocalypse",
+     "desc": "Complete Obsidian Pinnacle on Apocalypse Plus 5 difficulty.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1672970/ed0dff6b13815095b04f13ba4b2ee7c50f34a959.jpg",
+     "global": 5.0,
+     "ts": 1763921807
+    },
+    {
+     "name": "Bad Omen, Good Loot",
+     "desc": "Complete 10 missions where the difficulty has been modified by a Raid Captain's Banner.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1672970/52ae2b8c9c5d9886218f9b4483dd31a3f7382463.jpg",
+     "global": 5.0,
+     "ts": 1763921807
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1672970/header.jpg"
+  },
+  {
+   "appid": 2767030,
+   "name": "Marvel Rivals",
+   "hours": 816.8,
+   "total": 49,
+   "unlocked": 36,
+   "pct": 73.5,
+   "last_unlock": 1790126022,
+   "rarest": [
+    {
+     "name": "God of Treachery",
+     "desc": "As Loki, land one KO by stabbing from behind.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2767030/08ecc436da256b03a25484b63334ff1669975eb1.jpg",
+     "global": 4.6,
+     "ts": 1768529739
+    },
+    {
+     "name": "Hot & Trending",
+     "desc": "As Human Torch, land 3 KOs with a single use of Supernova.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2767030/d88b850a5c157bdb5244fc13d2b91abffc113c95.jpg",
+     "global": 5.3,
+     "ts": 1757727895
+    },
+    {
+     "name": "Smoke Screen",
+     "desc": "As the Punisher, land 3 KOs amidst the smoke of Scourge Grenade in a single game.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2767030/a9acd0138240c9b77d02ce47032ee46a6d50e739.jpg",
+     "global": 5.5,
+     "ts": 1790126022
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2767030/header.jpg"
+  },
+  {
+   "appid": 666570,
+   "name": "Infectonator 3: Apocalypse",
+   "hours": 10.1,
+   "total": 41,
+   "unlocked": 34,
+   "pct": 82.9,
+   "last_unlock": 1627684272,
+   "rarest": [
+    {
+     "name": "Second Win",
+     "desc": "Gain Victory in 2 Playthroughs",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/666570/2afcffb8e67ae2657c497a0089d88eb167e3d121.jpg",
+     "global": 18.8,
+     "ts": 1627684272
+    },
+    {
+     "name": "The Downside Up",
+     "desc": "Unlock the Demogrogo Zombie",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/666570/88042422d2debb4618a2143e32afdc23a38a7c10.jpg",
+     "global": 37.7,
+     "ts": 1610944710
+    },
+    {
+     "name": "Mother of Dragons",
+     "desc": "Kill The Khasalee",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/666570/eace1ecf10f552ae766ed6eda30195d6ae4c4ba3.jpg",
+     "global": 43.2,
+     "ts": 1627681716
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/666570/header.jpg"
+  },
+  {
+   "appid": 2315690,
+   "name": "WWE 2K24",
+   "hours": 343.1,
+   "total": 62,
+   "unlocked": 31,
+   "pct": 50.0,
+   "last_unlock": 1738342005,
+   "rarest": [
+    {
+     "name": "Rise Through the Ranks",
+     "desc": "Earn a Leaderboard Reward from a Ranked Play Season in MyFACTION.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2315690/49b39f431e57fa0592ce8b68b14b0148c19e6177.jpg",
+     "global": 1.0,
+     "ts": 1715732690
+    },
+    {
+     "name": "Faction Wars Champion",
+     "desc": "Defeat 30 Faction Wars Bosses in MyFACTION.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2315690/d903186d99f0583dab8b34f376e18ecd1f19d564.jpg",
+     "global": 1.3,
+     "ts": 1719876626
+    },
+    {
+     "name": "True Resilience",
+     "desc": "Win a Normal 1-On-1 match after kicking out of a Super finisher on Legend (Play Mode vs AI).",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2315690/0bca2e9b37665b0dac1177672b46d668e358d06e.jpg",
+     "global": 1.4,
+     "ts": 1738341734
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2315690/header.jpg"
+  },
+  {
+   "appid": 1942660,
+   "name": "WWE 2K23",
+   "hours": 241.7,
+   "total": 63,
+   "unlocked": 31,
+   "pct": 49.2,
+   "last_unlock": 1708280277,
+   "rarest": [
+    {
+     "name": "Faction Wars Champion",
+     "desc": "Win 100 Faction Wars Matches in MyFACTION.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1942660/c956383ee3041264b1055adb62383ddbdc1f8607.jpg",
+     "global": 1.0,
+     "ts": 1707012221
+    },
+    {
+     "name": "Chapter and Verse",
+     "desc": "Complete a Proving Grounds Chapter in MyFACTION.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1942660/3624006bc9f82eec2b839db89cabccd2a49e77a3.jpg",
+     "global": 1.5,
+     "ts": 1694448427
+    },
+    {
+     "name": "Never Felt More A-LIVE",
+     "desc": "Win 10 LIVE Events in MyFACTION.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1942660/ade68e9f1fb92f665d82e42860401a9b012770bf.jpg",
+     "global": 1.9,
+     "ts": 1703693234
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1942660/header.jpg"
+  },
+  {
+   "appid": 1912410,
+   "name": "Minecraft Dungeons II",
+   "hours": 11.1,
+   "total": 42,
+   "unlocked": 24,
+   "pct": 57.1,
+   "last_unlock": 1790837556,
+   "rarest": [
+    {
+     "name": "Wobble Watcher",
+     "desc": "Find the lost wobbles of Singer's Meadow",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1912410/e9df64b1201aab2225dfa0ce873a7ef8c7c8e764.jpg",
+     "global": 19.2,
+     "ts": 1790834590
+    },
+    {
+     "name": "Monstrous Crescendo",
+     "desc": "Defeat the Monstrous Opus",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1912410/c5eafd8ceab80d01c042290f681405c62fa14f89.jpg",
+     "global": 26.6,
+     "ts": 1790837397
+    },
+    {
+     "name": "Defender of Dimensions",
+     "desc": "Save the Overworld and the Sift.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1912410/d3bde4df2d82e09728216341d549a5fcca3514e6.jpg",
+     "global": 26.6,
+     "ts": 1790837556
+    }
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/251a51ddafa6cca66b7b434e96479a8d437a52db/header_alt_assets_1.jpg?t=1796114035"
+  },
+  {
+   "appid": 739630,
+   "name": "Phasmophobia",
+   "hours": 108.5,
+   "total": 54,
+   "unlocked": 21,
+   "pct": 38.9,
+   "last_unlock": 1770330705,
+   "rarest": [
+    {
+     "name": "Director",
+     "desc": "Create a custom difficulty",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/739630/fc3d23405ec0446647b8030bd17786be06b109a7.jpg",
+     "global": 12.0,
+     "ts": 1719339333
+    },
+    {
+     "name": "Professional",
+     "desc": "Complete 50 contracts",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/739630/29b991089b39f5bbce4f1bae45bf8dfc09578915.jpg",
+     "global": 15.8,
+     "ts": 1701396733
+    },
+    {
+     "name": "The Mimic Discovered",
+     "desc": "Successfully identify The Mimic for the first time",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/739630/1954408b1556093d54fb752f2bae220b06af9753.jpg",
+     "global": 17.4,
+     "ts": 1757904040
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/739630/header.jpg"
+  },
+  {
+   "appid": 1015500,
+   "name": "WWE 2K20",
+   "hours": 154.8,
+   "total": 51,
+   "unlocked": 16,
+   "pct": 31.4,
+   "last_unlock": 1645490387,
+   "rarest": [
+    {
+     "name": "A Fighter",
+     "desc": "2K CENTRAL TOWERS: Clear Roman Reigns' Tower",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1015500/078302e53fa4f0683167789cfa326b040bc77f4a.jpg",
+     "global": 3.0,
+     "ts": 1635029583
+    },
+    {
+     "name": "End Game",
+     "desc": "Win a Royal Rumble as entrant #1 or #2 against AI.(PLAY mode against A.I.)",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1015500/39a21fec7610122ed09e4b1160a0813fc2af802d.jpg",
+     "global": 5.3,
+     "ts": 1643482631
+    },
+    {
+     "name": "SNICKERS. Hunger to Win > Hunger",
+     "desc": "UNIVERSE: Play and Win 50 matches.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1015500/b16fd760e0e4dd225b8e2c7efb6a2c26a6b4dabb.jpg",
+     "global": 5.9,
+     "ts": 1635649789
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1015500/header.jpg"
+  },
+  {
+   "appid": 2592160,
+   "name": "Dispatch",
+   "hours": 7.7,
+   "total": 36,
+   "unlocked": 16,
+   "pct": 44.4,
+   "last_unlock": 1785618715,
+   "rarest": [
+    {
+     "name": "\"Muuuuurrrdaaaaah!\"",
+     "desc": "Chose the Path of Vengeance",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2592160/b8e36bd84b9d67610883057e4fbf02cf37586516.jpg",
+     "global": 27.0,
+     "ts": 1785618715
+    },
+    {
+     "name": "\"I'm a bleeder.\"",
+     "desc": "Kissed on a Stretcher",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2592160/6b853102501c06368d7984bd4ba410319dbb1ff5.jpg",
+     "global": 43.8,
+     "ts": 1785618673
+    },
+    {
+     "name": "\"I wish to make love to you again.\"",
+     "desc": "Gave Him a Second Chance",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2592160/8c62c282cdf156df0ca7788d9e77bd4e1ff3ff9b.jpg",
+     "global": 44.7,
+     "ts": 1785603981
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2592160/header.jpg"
+  },
+  {
+   "appid": 945360,
+   "name": "Among Us",
+   "hours": 86.3,
+   "total": 33,
+   "unlocked": 14,
+   "pct": 42.4,
+   "last_unlock": 1706497262,
+   "rarest": [
+    {
+     "name": "WATCH ME SCAN",
+     "desc": "Get killed during a medbay scan",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/945360/bf78b9db17985ba127345ac32258f3116ed7ec00.jpg",
+     "global": 7.3,
+     "ts": 1700033309
+    },
+    {
+     "name": "HIDDEN TALENT",
+     "desc": "Survive a Game as Crew in Hide n Seek Mode",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/945360/7428551173ce6c4ba93f2b0c7acd226ce208e18a.jpg",
+     "global": 9.7,
+     "ts": 1706497262
+    },
+    {
+     "name": "NEVER SUSPECT A THING",
+     "desc": "Win a 2 Impostor game with both Impostors alive at the end of the game.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/945360/9c5048637cd0aecf7f9fcd4ac4f46c0d0c1d7541.jpg",
+     "global": 25.8,
+     "ts": 1700034422
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/945360/header.jpg"
+  },
+  {
+   "appid": 2379780,
+   "name": "Balatro",
+   "hours": 25.7,
+   "total": 31,
+   "unlocked": 14,
+   "pct": 45.2,
+   "last_unlock": 1774921677,
+   "rarest": [
+    {
+     "name": "ROI",
+     "desc": "Buy 5 Vouchers by the end of Ante 4",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2379780/bedc566356cd2aff01c364c5d28e457398cbf8db.jpg",
+     "global": 15.6,
+     "ts": 1772994672
+    },
+    {
+     "name": "You Get What You Get",
+     "desc": "Win a run without rerolling the shop",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2379780/ef51600bad9ee0f338cde583d16a786ee3032536.jpg",
+     "global": 33.3,
+     "ts": 1774472536
+    },
+    {
+     "name": "Low Stakes",
+     "desc": "Win a run on at least Red Stake difficulty",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2379780/dd13d58459711c378794da939b08b7983f346176.jpg",
+     "global": 43.6,
+     "ts": 1773003834
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2379780/header.jpg"
+  },
+  {
+   "appid": 1818750,
+   "name": "MultiVersus",
+   "hours": 8.2,
+   "total": 28,
+   "unlocked": 13,
+   "pct": 46.4,
+   "last_unlock": 1660682410,
+   "rarest": [
+    {
+     "name": "Watch Your Head",
+     "desc": "Get 20 Ringouts with a Projectile",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1818750/4b85ba29676bab11f1d89539e64ea323d3242177.jpg",
+     "global": 14.9,
+     "ts": 1658822528
+    },
+    {
+     "name": "Signature Slammer",
+     "desc": "Get 10 low-damage Ringouts",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1818750/4b85ba29676bab11f1d89539e64ea323d3242177.jpg",
+     "global": 20.8,
+     "ts": 1660062582
+    },
+    {
+     "name": "Bun-Puncher Supreme",
+     "desc": "Get 100 Ringouts",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1818750/b002680bbaac3dbf3434668a6ca29e94cb4c2da0.jpg",
+     "global": 21.7,
+     "ts": 1660682410
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1818750/header.jpg"
+  },
+  {
+   "appid": 246620,
+   "name": "Plague Inc: Evolved",
+   "hours": 1.2,
+   "total": 250,
+   "unlocked": 12,
+   "pct": 4.8,
+   "last_unlock": 1672685059,
+   "rarest": [
+    {
+     "name": "Bacteria Cured!",
+     "desc": "Save the world from Bacteria on any difficulty",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/246620/cb3a3e052caaacb41e38365dbac563b77ba5d9eb.jpg",
+     "global": 33.1,
+     "ts": 1672652051
+    },
+    {
+     "name": "Red Rain",
+     "desc": "Discover the Profuse Bleeding combo",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/246620/91011bf800a8f211df45fea4e96b5f0654c671b2.jpg",
+     "global": 44.6,
+     "ts": 1672682710
+    },
+    {
+     "name": "Uh Oh",
+     "desc": "Discover the Oops symptom combo",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/246620/422f9feb90e49a30d7603f0c17dee729fe4a55fe.jpg",
+     "global": 50.5,
+     "ts": 1672685022
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/246620/header.jpg"
+  },
+  {
+   "appid": 271590,
+   "name": "Grand Theft Auto V Legacy",
+   "hours": 440.2,
+   "total": 77,
+   "unlocked": 11,
+   "pct": 14.3,
+   "last_unlock": 1702250811,
+   "rarest": [
+    {
+     "name": "Above the Law",
+     "desc": "GTA Online: Reach Rank 100.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/271590/2a147eaabdf907c7382262438d01c1fc28e27ac6.jpg",
+     "global": 22.2,
+     "ts": 1661991029
+    },
+    {
+     "name": "Crew Cut",
+     "desc": "GTA Online: Complete a Job as a member of a Crew.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/271590/85d425dd52b6a7fdd9cbd50dc31ccd081f96e51f.jpg",
+     "global": 22.9,
+     "ts": 1623004727
+    },
+    {
+     "name": "Making Moves",
+     "desc": "GTA Online: Reach Rank 50.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/271590/3b90539d5efee60897391b7a758b8be8a601c24b.jpg",
+     "global": 31.4,
+     "ts": 1623004727
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg"
+  },
+  {
+   "appid": 1515210,
+   "name": "The Past Within",
+   "hours": 1.8,
+   "total": 24,
+   "unlocked": 10,
+   "pct": 41.7,
+   "last_unlock": 1668830692,
+   "rarest": [
+    {
+     "name": "No way out",
+     "desc": "The Future - Chapter 2 - Eleven",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1515210/71a3f1b2b3ec5fe5fef0295c91701970e01068c2.jpg",
+     "global": 17.9,
+     "ts": 1668828903
+    },
+    {
+     "name": "Harvey's Song",
+     "desc": "The Future - Chapter 2 - Twelve",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1515210/dcf2b6c28645556619098c1ed1c98c9deb27fa60.jpg",
+     "global": 27.6,
+     "ts": 1668827714
+    },
+    {
+     "name": "A tooth for a tooth",
+     "desc": "The Future - Chapter 1 - Five",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1515210/b60cb0bcc5ab0c29359f5b1c370342cef2b15955.jpg",
+     "global": 35.3,
+     "ts": 1668825777
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1515210/header.jpg"
+  },
+  {
+   "appid": 3240220,
+   "name": "Grand Theft Auto V Enhanced",
+   "hours": 102.3,
+   "total": 77,
+   "unlocked": 9,
+   "pct": 11.7,
+   "last_unlock": 1765853798,
+   "rarest": [
+    {
+     "name": "Crew Cut",
+     "desc": "GTA Online: Complete a Job as a member of a Crew.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3240220/e17fcace5546edd7cd00901e13e4b24bf1b47d6f.jpg",
+     "global": 20.3,
+     "ts": 1750716523
+    },
+    {
+     "name": "Above the Law",
+     "desc": "GTA Online: Reach Rank 100.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3240220/aa55434f37dadab31e74ca75de8d500cc6777817.jpg",
+     "global": 22.4,
+     "ts": 1750716523
+    },
+    {
+     "name": "Decorated",
+     "desc": "GTA Online: Earn 30 Platinum Awards.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3240220/dd71aa8b6617cb7ddba275a39be75ed9c7e46d2c.jpg",
+     "global": 28.6,
+     "ts": 1765853798
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/3240220/header.jpg"
+  },
+  {
+   "appid": 2216830,
+   "name": "The Jackbox Party Pack 10",
+   "hours": 1.2,
+   "total": 20,
+   "unlocked": 9,
+   "pct": 45.0,
+   "last_unlock": 1743138495,
+   "rarest": [
+    {
+     "name": "Hypnotorious: Masterminds",
+     "desc": "Unanimously find The Outlier",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2216830/883929139b736598e6db32ea4a785a4907271e74.jpg",
+     "global": 16.1,
+     "ts": 1743136463
+    },
+    {
+     "name": "Hypnotorious: Self Aware",
+     "desc": "Correctly identify yourself as the outlier",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2216830/883929139b736598e6db32ea4a785a4907271e74.jpg",
+     "global": 28.0,
+     "ts": 1743136463
+    },
+    {
+     "name": "Timejinx: The Perfect Guest",
+     "desc": "Get all three questions correct in Time Hopping",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2216830/883929139b736598e6db32ea4a785a4907271e74.jpg",
+     "global": 41.6,
+     "ts": 1743137436
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2216830/header.jpg"
+  },
+  {
+   "appid": 817130,
+   "name": "WWE 2K19",
+   "hours": 25.2,
+   "total": 47,
+   "unlocked": 8,
+   "pct": 17.0,
+   "last_unlock": 1624606380,
+   "rarest": [
+    {
+     "name": "Stepping Stone",
+     "desc": "2K TOWERS: Complete one Tower.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/817130/e28c04dd7f292080092b41f2b8763d1a99e076c9.jpg",
+     "global": 9.6,
+     "ts": 1624262955
+    },
+    {
+     "name": "One down!",
+     "desc": "MyPLAYER TOWERS: Complete one Tower.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/817130/770817a312cd1cfb11716004c9c1bf57bef33e04.jpg",
+     "global": 11.9,
+     "ts": 1624606380
+    },
+    {
+     "name": "Superstar",
+     "desc": "MyPLAYER: Reach Prestige Rank 2.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/817130/b9e2f25da4b00fa5e330ec5401451dbfeac365d1.jpg",
+     "global": 19.5,
+     "ts": 1624515968
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/817130/header.jpg"
+  },
+  {
+   "appid": 794800,
+   "name": "Clue/Cluedo: Classic Edition",
+   "hours": 5.5,
+   "total": 19,
+   "unlocked": 8,
+   "pct": 42.1,
+   "last_unlock": 1687671578,
+   "rarest": [
+    {
+     "name": "\"A good friend will help you move ...\"",
+     "desc": "Host and complete a private game with friends.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/794800/1a2df9290f00714bf7bdcef4521ce92de5fa6fad.jpg",
+     "global": 19.6,
+     "ts": 1687492547
+    },
+    {
+     "name": "\"... a true friend will help you move a body.\"",
+     "desc": "Join and complete a private game with friends.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/794800/567f6aada81befce1e560dd0649e07a631ada028.jpg",
+     "global": 36.0,
+     "ts": 1687494731
+    },
+    {
+     "name": "\"Eliminate all other factors ...\"",
+     "desc": "Win a game without making a suggestion where no one shows you a card",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/794800/f200dae4011619ec1b5e5b678eb67f5896dd3943.jpg",
+     "global": 46.4,
+     "ts": 1687494731
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/794800/header.jpg"
+  },
+  {
+   "appid": 1135690,
+   "name": "Unpacking",
+   "hours": 1.6,
+   "total": 25,
+   "unlocked": 7,
+   "pct": 28.0,
+   "last_unlock": 1698601685,
+   "rarest": [
+    {
+     "name": "Blast some tunes",
+     "desc": "Turned on a music player.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1135690/862bc91289db4eccd77db401c826c9fefb9047ff.jpg",
+     "global": 31.6,
+     "ts": 1698600071
+    },
+    {
+     "name": "Independence",
+     "desc": "Unpacked 2013.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1135690/02f11a8005ee5f0749a75da9dc4cd6e26db4df00.jpg",
+     "global": 69.3,
+     "ts": 1698601685
+    },
+    {
+     "name": "Home cooking",
+     "desc": "Unpacked 2012.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1135690/9e52e39acea639ea5bab0636f1d4f45711b9bb70.jpg",
+     "global": 73.5,
+     "ts": 1698600500
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1135690/header.jpg"
+  },
+  {
+   "appid": 1142100,
+   "name": "WWE 2K BATTLEGROUNDS",
+   "hours": 32.1,
+   "total": 13,
+   "unlocked": 6,
+   "pct": 46.2,
+   "last_unlock": 1606190937,
+   "rarest": [
+    {
+     "name": "Nothing personal",
+     "desc": "Perform 20 taunts",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1142100/40bf89b1139eb4af9aa182ae437562286bd724f4.jpg",
+     "global": 10.3,
+     "ts": 1606190937
+    },
+    {
+     "name": "Welcome to the Sunshine State",
+     "desc": "Unlock the Everglades battleground",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1142100/5fe4069b980482bb013c0a12ef75a89fb22db90a.jpg",
+     "global": 11.1,
+     "ts": 1606158952
+    },
+    {
+     "name": "That's my signature",
+     "desc": "Perform 20 signature moves",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1142100/9917797048a54988df9303eda7982dde147a9a88.jpg",
+     "global": 23.3,
+     "ts": 1606120755
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1142100/header.jpg"
+  },
+  {
+   "appid": 990080,
+   "name": "Hogwarts Legacy",
+   "hours": 17.0,
+   "total": 45,
+   "unlocked": 6,
+   "pct": 13.3,
+   "last_unlock": 1733167360,
+   "rarest": [
+    {
+     "name": "The Toast of the Town",
+     "desc": "Find the Map Chamber as a Slytherin",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/990080/92b36c71d5eed910a58979f776c1d70a93ab117b.jpg",
+     "global": 22.8,
+     "ts": 1733167045
+    },
+    {
+     "name": "A Talent for Spending",
+     "desc": "Spend 5 Talent Points",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/990080/175cc1a73ae03d7bb6d5153467d8012eabaac2aa.jpg",
+     "global": 60.1,
+     "ts": 1733167360
+    },
+    {
+     "name": "A Keen Sense of Spell",
+     "desc": "Invoke Ancient Magic for the first time",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/990080/c54dcf12698edd975e71c525185854c635f60941.jpg",
+     "global": 70.8,
+     "ts": 1731630552
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/990080/header.jpg"
+  },
+  {
+   "appid": 997070,
+   "name": "Marvel's Avengers - The Definitive Edition",
+   "hours": 3.8,
+   "total": 50,
+   "unlocked": 6,
+   "pct": 12.0,
+   "last_unlock": 1612998702,
+   "rarest": [
+    {
+     "name": "A Little Bit Broken",
+     "desc": "Recruit Bruce Banner",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/997070/7722418117e9584b5fafba419b5211f02d51a174.jpg",
+     "global": 55.5,
+     "ts": 1612998702
+    },
+    {
+     "name": "Lost But Not Forgotten",
+     "desc": "Discover the location of the Chimera",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/997070/f2b3e142a3786c0390d2867c6d1d1fe511214d06.jpg",
+     "global": 56.8,
+     "ts": 1609394144
+    },
+    {
+     "name": "The Adventure Begins",
+     "desc": "Escape the clutches of AIM in New Jersey",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/997070/0608b43c0cb98cdf8b7f833ae39ae6d8c930ce7a.jpg",
+     "global": 58.4,
+     "ts": 1609393649
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/997070/header.jpg"
+  },
+  {
+   "appid": 1850960,
+   "name": "The Jackbox Party Pack 9",
+   "hours": 2.3,
+   "total": 20,
+   "unlocked": 6,
+   "pct": 30.0,
+   "last_unlock": 1743132213,
+   "rarest": [
+    {
+     "name": "Roomerang: Catfished!",
+     "desc": "Get every vote in the Quickie Round",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1850960/fae15bd8173e7612b17c65739fdd5fad54ae189f.jpg",
+     "global": 8.5,
+     "ts": 1743132213
+    },
+    {
+     "name": "Nonsensory: Circuit Breaker",
+     "desc": "Every player gets the same question exactly right",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1850960/fae15bd8173e7612b17c65739fdd5fad54ae189f.jpg",
+     "global": 14.6,
+     "ts": 1743050408
+    },
+    {
+     "name": "Nonsensory: The Confidence of Youth",
+     "desc": "Use Confidence every time in one round",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1850960/fae15bd8173e7612b17c65739fdd5fad54ae189f.jpg",
+     "global": 21.7,
+     "ts": 1743051100
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1850960/header.jpg"
+  },
+  {
+   "appid": 1332010,
+   "name": "Stray",
+   "hours": 1.8,
+   "total": 24,
+   "unlocked": 6,
+   "pct": 25.0,
+   "last_unlock": 1669362513,
+   "rarest": [
+    {
+     "name": "A Little Chatty",
+     "desc": "Meow 100 times.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1332010/84ad792f8cf157869500e1985821e9f679b967b2.jpg",
+     "global": 64.6,
+     "ts": 1669361752
+    },
+    {
+     "name": "Cat-a-Pult",
+     "desc": "Jump 500 times.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1332010/2518f9bc02ec621dbc37638da897dc1b9c1a820e.jpg",
+     "global": 64.7,
+     "ts": 1669362513
+    },
+    {
+     "name": "Curiosity Killed the Cat",
+     "desc": "Wear the paper bag.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1332010/d651729c1f0fadd92329aa7874c11588f9b17a1d.jpg",
+     "global": 69.6,
+     "ts": 1669361274
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/header.jpg"
+  },
+  {
+   "appid": 431960,
+   "name": "Wallpaper Engine",
+   "hours": 37.4,
+   "total": 17,
+   "unlocked": 5,
+   "pct": 29.4,
+   "last_unlock": 1639016308,
+   "rarest": [
+    {
+     "name": "Pest",
+     "desc": "Cause 1 fatal error or trigger 128 warnings in the editor.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/1f519ad16689ebdd4860d548f0979ada9e739ef5.jpg",
+     "global": 33.4,
+     "ts": 1626506176
+    },
+    {
+     "name": "Out of disk space",
+     "desc": "Use 100 different wallpapers from the Workshop.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/53c2189431308f46ef77d0c5eb1ecac697d703a6.jpg",
+     "global": 40.0,
+     "ts": 1639016308
+    },
+    {
+     "name": "Hard to pick just one",
+     "desc": "Use 50 different wallpapers from the Workshop.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/431960/09f51531c6243518225293fcdc81c8894ba7def6.jpg",
+     "global": 54.8,
+     "ts": 1626639729
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/431960/header.jpg"
+  },
+  {
+   "appid": 1172470,
+   "name": "Apex Legends",
+   "hours": 14.4,
+   "total": 12,
+   "unlocked": 5,
+   "pct": 41.7,
+   "last_unlock": 1614308671,
+   "rarest": [
+    {
+     "name": "Apex Assault",
+     "desc": "Win a game as an assault character",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1172470/65bc35fdbe07c89fe3e3b06ab3079e6fc143cc38.jpg",
+     "global": 31.4,
+     "ts": 1614228555
+    },
+    {
+     "name": "Team Player",
+     "desc": "Respawn a teammate",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1172470/03754c9a8c98ec9362e245a8bd0e8cdbb2e22aea.jpg",
+     "global": 40.0,
+     "ts": 1614302353
+    },
+    {
+     "name": "Kill Leader",
+     "desc": "Become the Kill Leader",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1172470/88c298423ddcf009d522b6833086bb51f9ee4fe6.jpg",
+     "global": 41.4,
+     "ts": 1614300703
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg"
+  },
+  {
+   "appid": 1301210,
+   "name": "Knockout City™",
+   "hours": 4.0,
+   "total": 50,
+   "unlocked": 5,
+   "pct": 10.0,
+   "last_unlock": 1636178167,
+   "rarest": [
+    {
+     "name": "Most Valuable Player",
+     "desc": "Be the MVP of a three or four player team 5 times",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1301210/b5b178a1981b8bb8804f683d9025afa4849bbd18.jpg",
+     "global": 26.7,
+     "ts": 1626988374
+    },
+    {
+     "name": "High Score",
+     "desc": "Score 3 Hits with a Multi Ball in quick succession",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1301210/75cec06d39b404a7dc9d14fd6f4d57ca22feaeda.jpg",
+     "global": 27.9,
+     "ts": 1626507276
+    },
+    {
+     "name": "Catching Bullets",
+     "desc": "Catch a Sniper Shot",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1301210/a8b9b7882f3668f3443244b999ebe5928d14b6ca.jpg",
+     "global": 31.0,
+     "ts": 1626509598
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1301210/header.jpg"
+  },
+  {
+   "appid": 341800,
+   "name": "Keep Talking and Nobody Explodes",
+   "hours": 3.3,
+   "total": 10,
+   "unlocked": 5,
+   "pct": 50.0,
+   "last_unlock": 1706323077,
+   "rarest": [
+    {
+     "name": "All in Moderation",
+     "desc": "Defuse all bombs in the \"Moderate\" section.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/341800/e52091f8d5f53260889c35673efafd6de3f4e8a0.jpg",
+     "global": 19.5,
+     "ts": 1647660451
+    },
+    {
+     "name": "Trust the Expert",
+     "desc": "Disarm 100 modules.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/341800/caf8018445790ca17db05567cece506991f6147e.jpg",
+     "global": 26.9,
+     "ts": 1706323077
+    },
+    {
+     "name": "Experience is the Best Teacher",
+     "desc": "Disarm each type of module at least once.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/341800/ac0f40573c5b9c833664dab13cef430fe9abbe02.jpg",
+     "global": 30.6,
+     "ts": 1647659341
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/341800/header.jpg"
+  },
+  {
+   "appid": 997010,
+   "name": "Police Simulator: Patrol Officers",
+   "hours": 1.3,
+   "total": 20,
+   "unlocked": 4,
+   "pct": 20.0,
+   "last_unlock": 1627176710,
+   "rarest": [
+    {
+     "name": "Welcome To Chester",
+     "desc": "Start your first shift in Chester.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/997010/79fa9e51fb5a213e64c7249acbcba6830ceb65d7.jpg",
+     "global": 61.5,
+     "ts": 1627176710
+    },
+    {
+     "name": "A Star On The Rise",
+     "desc": "Collect your first Duty Star.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/997010/af6385ffb7159043649bbd250535c6b2afcbaafc.jpg",
+     "global": 83.5,
+     "ts": 1627175296
+    },
+    {
+     "name": "Wrecker Checker",
+     "desc": "Justifiably order a car towed.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/997010/113a37222258eb8d0154f9ddf84bda58bb5a9328.jpg",
+     "global": 84.9,
+     "ts": 1627175646
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/997010/header.jpg"
+  },
+  {
+   "appid": 1157700,
+   "name": "Pro Wrestling Sim",
+   "hours": 0.2,
+   "total": 16,
+   "unlocked": 4,
+   "pct": 25.0,
+   "last_unlock": 1742580863,
+   "rarest": [
+    {
+     "name": "Five Star Classic",
+     "desc": "Book a match which gets at 5 stars match quality",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1157700/6879b0750c07251117748a144355a120cad30178.jpg",
+     "global": 36.1,
+     "ts": 1742580630
+    },
+    {
+     "name": "Regional Wrasslin",
+     "desc": "Play as a regional promotion",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1157700/683e9dbdd88e0699dbc8843f85173d0f4fffdd06.jpg",
+     "global": 42.9,
+     "ts": 1742580349
+    },
+    {
+     "name": "Global Domination",
+     "desc": "Play as a global sized promotion",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1157700/1e2a01145ea6675713f4ec81509635a6855fc929.jpg",
+     "global": 47.0,
+     "ts": 1742580863
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1157700/header.jpg"
+  },
+  {
+   "appid": 346900,
+   "name": "AdVenture Capitalist",
+   "hours": 95.0,
+   "total": 31,
+   "unlocked": 3,
+   "pct": 9.7,
+   "last_unlock": 1642132813,
+   "rarest": [
+    {
+     "name": "The Big Hundsky!",
+     "desc": "Buy 100 of Everything on Earth",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/346900/040e620af8ae797c4caad533c948b795cf19324c.jpg",
+     "global": 50.3,
+     "ts": 1642132813
+    },
+    {
+     "name": "You've Struck Oil!",
+     "desc": "Purchase Your First Oil Rig",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/346900/b84a26538437d94c201997c2dd3d02a9683db50a.jpg",
+     "global": 73.0,
+     "ts": 1619664021
+    },
+    {
+     "name": "Serious Citrus!",
+     "desc": "Purchase 100 Lemonade Stands",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/346900/d9d13a63444b263247c519c003f5421ab2e5435b.jpg",
+     "global": 84.9,
+     "ts": 1619578265
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/346900/header.jpg"
+  },
+  {
+   "appid": 1426210,
+   "name": "It Takes Two",
+   "hours": 9.5,
+   "total": 20,
+   "unlocked": 3,
+   "pct": 15.0,
+   "last_unlock": 1620782270,
+   "rarest": [
+    {
+     "name": "Look At Him Go",
+     "desc": "Shoot for the stars, literally.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/602ee8c20ef1d17c7e4428a85b3cbcbc78843df4.jpg",
+     "global": 43.0,
+     "ts": 1620782270
+    },
+    {
+     "name": "Fried Friendship",
+     "desc": "It takes two to… torture.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/3f57e101c13e1fd9bcfbaf8da2c847248577a8c6.jpg",
+     "global": 48.0,
+     "ts": 1620611058
+    },
+    {
+     "name": "Struck A Pose",
+     "desc": "Self-inflicted paparazzi.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1426210/0e2c267a7f73173534e0a56756d7ae2e166f8050.jpg",
+     "global": 48.7,
+     "ts": 1620613045
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1426210/header.jpg"
+  },
+  {
+   "appid": 2968420,
+   "name": "PowerWash Simulator 2",
+   "hours": 5.8,
+   "total": 70,
+   "unlocked": 3,
+   "pct": 4.3,
+   "last_unlock": 1761852869,
+   "rarest": [
+    {
+     "name": "Doggy Bath",
+     "desc": "In the Dog Car job, have soap on every wash task at the same time",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2968420/2212a306b35209ac4540095dc486ee34410dd611.jpg",
+     "global": 30.1,
+     "ts": 1761851688
+    },
+    {
+     "name": "High Pressure",
+     "desc": "Complete a wash task while abseiling",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2968420/f76de68fa490e7bc7628607bbcbddc069dd3234a.jpg",
+     "global": 73.0,
+     "ts": 1761852869
+    },
+    {
+     "name": "All Moved In",
+     "desc": "Complete the Removals Van job in Career Mode",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2968420/ee309350d804b50927f3c2910518e196a1381b15.jpg",
+     "global": 93.9,
+     "ts": 1761595157
+    }
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/91fea40a711c5a74cce1bb1a9e05c48a379f6aa0/header.jpg?t=1796312896"
+  },
+  {
+   "appid": 403120,
+   "name": "THE GAME OF LIFE ",
+   "hours": 3.8,
+   "total": 10,
+   "unlocked": 3,
+   "pct": 30.0,
+   "last_unlock": 1686933613,
+   "rarest": [
+    {
+     "name": "Spin, spin, spin",
+     "desc": "Spin the wheel 100 times",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/403120/1fc9e68aaac8f76b3da8101251051bb58b929ae7.jpg",
+     "global": 26.0,
+     "ts": 1618300672
+    },
+    {
+     "name": "Rags to Riches!",
+     "desc": "Collect over 3000K",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/403120/ad65879a94c6f3e6db6c6227c68f9a67ee052a98.jpg",
+     "global": 32.2,
+     "ts": 1686933613
+    },
+    {
+     "name": "Spin to win!",
+     "desc": "Finish a Full game mode in first place",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/403120/4ad43dd8f32e52abcaea2cf0987ae6f84c5e3fa9.jpg",
+     "global": 38.8,
+     "ts": 1686933613
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/403120/header.jpg"
+  },
+  {
+   "appid": 1552350,
+   "name": "The Jackbox Party Pack 8",
+   "hours": 1.3,
+   "total": 20,
+   "unlocked": 3,
+   "pct": 15.0,
+   "last_unlock": 1742616331,
+   "rarest": [
+    {
+     "name": "The Wheel: It’s Anyone’s Game",
+     "desc": "Spun the wheel when all players had enough points to win the game",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1552350/1de7008797d5738537ad27c452e26245a633157b.jpg",
+     "global": 8.0,
+     "ts": 1742613955
+    },
+    {
+     "name": "The Poll Mine: Perfect Round",
+     "desc": "Your team went an entire round without selecting an incorrect door",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1552350/1de7008797d5738537ad27c452e26245a633157b.jpg",
+     "global": 52.8,
+     "ts": 1742615567
+    },
+    {
+     "name": "Drawful Animate: Palette Cleanser",
+     "desc": "Used all three colors in an animation",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1552350/1de7008797d5738537ad27c452e26245a633157b.jpg",
+     "global": 57.2,
+     "ts": 1742616331
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1552350/header.jpg"
+  },
+  {
+   "appid": 714010,
+   "name": "Aimlabs",
+   "hours": 0.2,
+   "total": 114,
+   "unlocked": 3,
+   "pct": 2.6,
+   "last_unlock": 1650263324,
+   "rarest": [
+    {
+     "name": "Ninjashot Noob",
+     "desc": "Played Ninjashot 1 Time",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/714010/3d03bc69280aab1d2517cb6b1f1e6d1bde9f996b.jpg",
+     "global": 6.2,
+     "ts": 1650263324
+    },
+    {
+     "name": "Founder",
+     "desc": "Aim Lab Founder",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/714010/8d753512e8a958e2725a69b5b823c00cad0fceef.jpg",
+     "global": 92.6,
+     "ts": 1650263104
+    },
+    {
+     "name": "Early Access User",
+     "desc": "Aim Lab Early Access User",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/714010/0ec4cea50cc6770963477d82c56449e75f92ed59.jpg",
+     "global": 92.6,
+     "ts": 1650263104
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/714010/header.jpg"
+  },
+  {
+   "appid": 1290000,
+   "name": "PowerWash Simulator",
+   "hours": 6.5,
+   "total": 100,
+   "unlocked": 2,
+   "pct": 2.0,
+   "last_unlock": 1750719828,
+   "rarest": [
+    {
+     "name": "Side Hustle",
+     "desc": "Complete a Bonus Job",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1290000/f3e096083606d0b3d17a2b95a4f0f7da97d3c44d.jpg",
+     "global": 32.5,
+     "ts": 1750719828
+    },
+    {
+     "name": "Starting Out",
+     "desc": "Earn 5 Stars in Career Mode",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1290000/1b0f079c24368790e791389091b08d334883e38e.jpg",
+     "global": 82.3,
+     "ts": 1735256491
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1290000/header.jpg"
+  },
+  {
+   "appid": 405310,
+   "name": "LEGO® MARVEL's Avengers",
+   "hours": 3.8,
+   "total": 70,
+   "unlocked": 2,
+   "pct": 2.9,
+   "last_unlock": 1725477561,
+   "rarest": [
+    {
+     "name": "Always Angry",
+     "desc": "Transform from Banner to Hulk",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/405310/08fb790c0710ea1e00c1800f955f14f0f03a7779.jpg",
+     "global": 49.1,
+     "ts": 1725476435
+    },
+    {
+     "name": "True Avenger",
+     "desc": "Achieve True Avenger in any level",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/405310/fd85a553270cd4048e5dfab3a3af7c152e2167cb.jpg",
+     "global": 66.2,
+     "ts": 1725477561
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/405310/header.jpg"
+  },
+  {
+   "appid": 413150,
+   "name": "Stardew Valley",
+   "hours": 2.6,
+   "total": 49,
+   "unlocked": 2,
+   "pct": 4.1,
+   "last_unlock": 1618342083,
+   "rarest": [
+    {
+     "name": "Cowpoke",
+     "desc": "Earn 50,000g",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/413150/2a5c84271214a05435ea1c7a60bacc1cbbc5fa5a.jpg",
+     "global": 55.4,
+     "ts": 1618342082
+    },
+    {
+     "name": "Greenhorn",
+     "desc": "Earn 15,000g",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/413150/dac82a85ceb1493bb2155d41890b4a6099f5eaa5.jpg",
+     "global": 62.7,
+     "ts": 1618342083
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg"
+  },
+  {
+   "appid": 252950,
+   "name": "Rocket League",
+   "hours": 1.9,
+   "total": 88,
+   "unlocked": 2,
+   "pct": 2.3,
+   "last_unlock": 1548716210,
+   "rarest": [
+    {
+     "name": "Know the Drill",
+     "desc": "Complete a Practice Drill",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/252950/44f63dd8f08d7692d5528c3a8831ea3b171140f0.jpg",
+     "global": 49.8,
+     "ts": 1548716210
+    },
+    {
+     "name": "Turbocharger",
+     "desc": "Use your Rocket Boost for a total of 5 minutes",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/252950/ea22e69de9d44c05e6ce497db64e6d82b1d53187.jpg",
+     "global": 80.5,
+     "ts": null
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/252950/header.jpg"
+  },
+  {
+   "appid": 1987080,
+   "name": "Inside the Backrooms",
+   "hours": 1.3,
+   "total": 31,
+   "unlocked": 2,
+   "pct": 6.5,
+   "last_unlock": 1660531930,
+   "rarest": [
+    {
+     "name": "ENTITY ## VICTIM",
+     "desc": "You have been killed by the unknown entity of the backrooms.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1987080/b5444ea7d16b6031583c3c5f4eb8b73bc377f8b3.jpg",
+     "global": 57.9,
+     "ts": 1660531930
+    },
+    {
+     "name": "INSIDE THE BACKROOMS",
+     "desc": "You are inside the backrooms",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1987080/2209333ba1b383b2f4222b1cffb8af031a1fe2dd.jpg",
+     "global": 89.0,
+     "ts": 1660529718
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1987080/header.jpg"
+  },
+  {
+   "appid": 1929610,
+   "name": "Demonologist",
+   "hours": 0.5,
+   "total": 31,
+   "unlocked": 2,
+   "pct": 6.5,
+   "last_unlock": 1682980466,
+   "rarest": [
+    {
+     "name": "Ghost Chaser",
+     "desc": "Correctly identify the ghost once.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1929610/dd0ab3f527f3ed2165b6df9b2a309e64ce0b1769.jpg",
+     "global": 78.6,
+     "ts": 1682980466
+    },
+    {
+     "name": "The Descent Into Madness...",
+     "desc": "Play on the Abandoned House map.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1929610/627c791323e22c155140d2d720371c14b2f66112.jpg",
+     "global": 93.8,
+     "ts": 1682979092
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1929610/header.jpg"
+  },
+  {
+   "appid": 2878600,
+   "name": "Harry Potter: Quidditch Champions",
+   "hours": 0.1,
+   "total": 31,
+   "unlocked": 2,
+   "pct": 6.5,
+   "last_unlock": 1731868315,
+   "rarest": [
+    {
+     "name": "Bottle Fame",
+     "desc": "Complete a Career Challenge",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2878600/819e56f5c2ed454df4518f6f6a7472822021400d.jpg",
+     "global": 89.1,
+     "ts": 1731868315
+    },
+    {
+     "name": "Look! Mum Made You a Sweater!",
+     "desc": "Customize a character in your roster",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2878600/3dd0c064c85c4ad0c8bc4bb85fb0fadd52083dca.jpg",
+     "global": 90.2,
+     "ts": 1731868292
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2878600/header.jpg"
+  },
+  {
+   "appid": 588430,
+   "name": "Fallout Shelter",
+   "hours": 1.9,
+   "total": 35,
+   "unlocked": 1,
+   "pct": 2.9,
+   "last_unlock": 1608094636,
+   "rarest": [
+    {
+     "name": "Mattress Stuffer",
+     "desc": "Collect 1000 Caps",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/588430/e9adf5e5069874e87de6cce98379eeb5112e06b2.jpg",
+     "global": 69.8,
+     "ts": 1608094636
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/588430/header.jpg"
+  },
+  {
+   "appid": 1817070,
+   "name": "Marvel’s Spider-Man Remastered",
+   "hours": 1.3,
+   "total": 78,
+   "unlocked": 1,
+   "pct": 1.3,
+   "last_unlock": 1790022529,
+   "rarest": [
+    {
+     "name": "Knocking Down Kingpin",
+     "desc": "Defeat Fisk",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1817070/aaccffae0fb7e685b910a46340a13149dd9bd9bb.jpg",
+     "global": 90.2,
+     "ts": 1790022529
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1817070/header.jpg"
+  },
+  {
+   "appid": 3364070,
+   "name": "The Jackbox Party Pack 11",
+   "hours": 0.8,
+   "total": 20,
+   "unlocked": 1,
+   "pct": 5.0,
+   "last_unlock": 1761278904,
+   "rarest": [
+    {
+     "name": "Legends of Trivia: Ogre the Hill",
+     "desc": "Complete Guessing Grove",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3364070/7fb163beaa22ec28e6244d7c1de891b6b9269cf7.jpg",
+     "global": 62.2,
+     "ts": 1761278904
+    }
+   ],
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3364070/35c35317cc3f6ac5733896ab00c4cfbd5a1a025d/header.jpg?t=1774630140"
+  },
+  {
+   "appid": 979070,
+   "name": "Just Die Already",
+   "hours": 0.5,
+   "total": 12,
+   "unlocked": 1,
+   "pct": 8.3,
+   "last_unlock": 1726625712,
+   "rarest": [
+    {
+     "name": "Freedom!",
+     "desc": "Escape the Retirement Home.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/979070/073e40ad9627ee3ef432a4890a2dbd5e65f59fc2.jpg",
+     "global": 78.5,
+     "ts": 1726625712
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/979070/header.jpg"
+  },
+  {
+   "appid": 1085660,
+   "name": "Destiny 2",
+   "hours": 0.4,
+   "total": 23,
+   "unlocked": 1,
+   "pct": 4.3,
+   "last_unlock": 1570061673,
+   "rarest": [
+    {
+     "name": "Zavala's Lieutenant",
+     "desc": "Acquire each Titan subclass.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1085660/c4b32b8cc89ee429acd52cada5520af99fd253e9.jpg",
+     "global": 24.0,
+     "ts": 1570061673
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1085660/header.jpg"
+  },
+  {
+   "appid": 265930,
+   "name": "Goat Simulator",
+   "hours": 0.4,
+   "total": 127,
+   "unlocked": 1,
+   "pct": 0.8,
+   "last_unlock": 1443382431,
+   "rarest": [
+    {
+     "name": "Angel Goat",
+     "desc": "Do no evil.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/265930/761d4d1b6ac541b840a5a7cd619d637ae7076a72.jpg",
+     "global": 52.1,
+     "ts": 1443382431
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/265930/header.jpg"
+  },
+  {
+   "appid": 291550,
+   "name": "Brawlhalla",
+   "hours": 0.1,
+   "total": 65,
+   "unlocked": 1,
+   "pct": 1.5,
+   "last_unlock": 1608103766,
+   "rarest": [
+    {
+     "name": "Welcome to Brawlhalla!",
+     "desc": "Play a matchmaking game.",
+     "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/291550/74a940c399f4135fb22102766d350f19eeddecca.jpg",
+     "global": 62.6,
+     "ts": 1608103766
+    }
+   ],
+   "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/291550/header.jpg"
+  },
+  {
+   "appid": 470220,
+   "name": "UNO",
+   "hours": 139.8,
+   "total": 12,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 317360,
+   "name": "Double Action: Boogaloo",
+   "hours": 11.5,
+   "total": 31,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 105600,
+   "name": "Terraria",
+   "hours": 2.8,
+   "total": 137,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 2552430,
+   "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
+   "hours": 2.0,
+   "total": 197,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 304930,
+   "name": "Unturned",
+   "hours": 1.4,
+   "total": 95,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 334230,
+   "name": "Town of Salem",
+   "hours": 0.9,
+   "total": 361,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1607680,
+   "name": "Bread & Fred",
+   "hours": 0.8,
+   "total": 26,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 268910,
+   "name": "Cuphead",
+   "hours": 0.7,
+   "total": 42,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1061090,
+   "name": "Jump King",
+   "hours": 0.2,
+   "total": 48,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 967050,
+   "name": "Pacify",
+   "hours": 0.2,
+   "total": 52,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 2280,
+   "name": "DOOM + DOOM II",
+   "hours": 0.0,
+   "total": 33,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 325730,
+   "name": "The Hive",
+   "hours": 0.0,
+   "total": 37,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 346110,
+   "name": "ARK: Survival Evolved",
+   "hours": 0.0,
+   "total": 32,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 368260,
+   "name": "Marvel's Midnight Suns",
+   "hours": 0.0,
+   "total": 72,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 469720,
+   "name": "Monsters' Den: Godfall",
+   "hours": 0.0,
+   "total": 69,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 613100,
+   "name": "House Flipper",
+   "hours": 0.0,
+   "total": 96,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 624690,
+   "name": "NEXT JUMP: Shmup Tactics",
+   "hours": 0.0,
+   "total": 51,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 647830,
+   "name": "LEGO® MARVEL Super Heroes 2",
+   "hours": 0.0,
+   "total": 75,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 699920,
+   "name": "Despotism 3k",
+   "hours": 0.0,
+   "total": 30,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 710600,
+   "name": "Red Bow",
+   "hours": 0.0,
+   "total": 37,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 749860,
+   "name": "Super Sportmatchen",
+   "hours": 0.0,
+   "total": 29,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 809880,
+   "name": "Degrees of Separation",
+   "hours": 0.0,
+   "total": 10,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 924970,
+   "name": "Back 4 Blood",
+   "hours": 0.0,
+   "total": 93,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 961620,
+   "name": "Flashback",
+   "hours": 0.0,
+   "total": 12,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 968550,
+   "name": "Tinytopia",
+   "hours": 0.0,
+   "total": 66,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 994730,
+   "name": "Banner of the Maid",
+   "hours": 0.0,
+   "total": 24,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1062830,
+   "name": "Embr",
+   "hours": 0.0,
+   "total": 29,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1088850,
+   "name": "Marvel's Guardians of the Galaxy",
+   "hours": 0.0,
+   "total": 59,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1121720,
+   "name": "Monsters' Den Chronicles",
+   "hours": 0.0,
+   "total": 14,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1218210,
+   "name": "Coromon",
+   "hours": 0.0,
+   "total": 80,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1274570,
+   "name": "DEVOUR",
+   "hours": 0.0,
+   "total": 131,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1435790,
+   "name": "Escape Simulator",
+   "hours": 0.0,
+   "total": 25,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1472560,
+   "name": "I Am Fish",
+   "hours": 0.0,
+   "total": 29,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1522160,
+   "name": "Disney Epic Mickey: Rebrushed",
+   "hours": 0.0,
+   "total": 39,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1546970,
+   "name": "Grand Theft Auto III - The Definitive Edition",
+   "hours": 0.0,
+   "total": 29,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1546990,
+   "name": "Grand Theft Auto: Vice City - The Definitive Edition",
+   "hours": 0.0,
+   "total": 34,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1547000,
+   "name": "Grand Theft Auto: San Andreas - The Definitive Edition",
+   "hours": 0.0,
+   "total": 35,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1647920,
+   "name": "Valfaris: Mecha Therion",
+   "hours": 0.0,
+   "total": 44,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1817190,
+   "name": "Marvel's Spider-Man: Miles Morales",
+   "hours": 0.0,
+   "total": 50,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 1971870,
+   "name": "Mortal Kombat 1",
+   "hours": 0.0,
+   "total": 50,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 2552440,
+   "name": "KINGDOM HEARTS HD 2.8 Final Chapter Prologue",
+   "hours": 0.0,
+   "total": 69,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 2552450,
+   "name": "KINGDOM HEARTS III + Re Mind (DLC)",
+   "hours": 0.0,
+   "total": 51,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  },
+  {
+   "appid": 2668510,
+   "name": "Red Dead Redemption",
+   "hours": 0.0,
+   "total": 51,
+   "unlocked": 0,
+   "pct": 0.0,
+   "last_unlock": null,
+   "rarest": []
+  }
+ ]
+}

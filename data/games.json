@@ -1,15 +1,15 @@
 {
   "game_count": 133,
-  "total_hours": 3708,
+  "total_hours": 3773,
   "games": [
     {
       "appid": 2767030,
       "name": "Marvel Rivals",
-      "minutes": 47014,
-      "hours": 783.6,
-      "pct": 21.1,
-      "last_played": "Sep 22, 2026",
-      "last_played_ts": 1790122262,
+      "minutes": 49005,
+      "hours": 816.8,
+      "pct": 21.6,
+      "last_played": "Nov 26, 2026",
+      "last_played_ts": 1795671918,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2767030/header.jpg"
     },
     {
@@ -17,7 +17,7 @@
       "name": "Grand Theft Auto V Legacy",
       "minutes": 26414,
       "hours": 440.2,
-      "pct": 11.9,
+      "pct": 11.7,
       "last_played": "Oct 27, 2024",
       "last_played_ts": 1730079105,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg"
@@ -27,7 +27,7 @@
       "name": "WWE 2K24",
       "minutes": 20587,
       "hours": 343.1,
-      "pct": 9.3,
+      "pct": 9.1,
       "last_played": "Jan 31, 2025",
       "last_played_ts": 1738342039,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2315690/header.jpg"
@@ -37,7 +37,7 @@
       "name": "WWE 2K22",
       "minutes": 20038,
       "hours": 334.0,
-      "pct": 9.0,
+      "pct": 8.9,
       "last_played": "Jan 16, 2024",
       "last_played_ts": 1705389974,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1255630/header.jpg"
@@ -47,7 +47,7 @@
       "name": "WWE 2K23",
       "minutes": 14501,
       "hours": 241.7,
-      "pct": 6.5,
+      "pct": 6.4,
       "last_played": "Mar 03, 2024",
       "last_played_ts": 1709442111,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1942660/header.jpg"
@@ -57,7 +57,7 @@
       "name": "WWE 2K20",
       "minutes": 9286,
       "hours": 154.8,
-      "pct": 4.2,
+      "pct": 4.1,
       "last_played": "Feb 11, 2024",
       "last_played_ts": 1707693651,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1015500/header.jpg"
@@ -67,7 +67,7 @@
       "name": "UNO",
       "minutes": 8387,
       "hours": 139.8,
-      "pct": 3.8,
+      "pct": 3.7,
       "last_played": "Jul 31, 2023",
       "last_played_ts": 1690861388,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/470220/header.jpg"
@@ -77,7 +77,7 @@
       "name": "Clicker Heroes",
       "minutes": 7995,
       "hours": 133.2,
-      "pct": 3.6,
+      "pct": 3.5,
       "last_played": "Sep 21, 2025",
       "last_played_ts": 1758506882,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/363970/header.jpg"
@@ -87,7 +87,7 @@
       "name": "Dead by Daylight",
       "minutes": 7284,
       "hours": 121.4,
-      "pct": 3.3,
+      "pct": 3.2,
       "last_played": "Jun 28, 2026",
       "last_played_ts": 1782622290,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/381210/header.jpg"
@@ -105,11 +105,11 @@
     {
       "appid": 3240220,
       "name": "Grand Theft Auto V Enhanced",
-      "minutes": 6028,
-      "hours": 100.5,
+      "minutes": 6137,
+      "hours": 102.3,
       "pct": 2.7,
-      "last_played": "Jan 23, 2026",
-      "last_played_ts": 1769222116,
+      "last_played": "Nov 11, 2026",
+      "last_played_ts": 1794446679,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3240220/header.jpg"
     },
     {
@@ -117,7 +117,7 @@
       "name": "AdVenture Capitalist",
       "minutes": 5700,
       "hours": 95.0,
-      "pct": 2.6,
+      "pct": 2.5,
       "last_played": "Jan 28, 2022",
       "last_played_ts": 1643348969,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/346900/header.jpg"
@@ -163,13 +163,23 @@
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/249130/header.jpg"
     },
     {
+      "appid": 2357570,
+      "name": "Overwatch®",
+      "minutes": 2478,
+      "hours": 41.3,
+      "pct": 1.1,
+      "last_played": "Oct 23, 2026",
+      "last_played_ts": 1792782991,
+      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2357570/header.jpg"
+    },
+    {
       "appid": 431960,
       "name": "Wallpaper Engine",
-      "minutes": 2241,
+      "minutes": 2245,
       "hours": 37.4,
       "pct": 1.0,
-      "last_played": "Jul 10, 2026",
-      "last_played_ts": 1783692093,
+      "last_played": "Oct 18, 2026",
+      "last_played_ts": 1792366019,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/431960/header.jpg"
     },
     {
@@ -177,20 +187,20 @@
       "name": "WWE 2K BATTLEGROUNDS",
       "minutes": 1924,
       "hours": 32.1,
-      "pct": 0.9,
+      "pct": 0.8,
       "last_played": "Jun 14, 2022",
       "last_played_ts": 1655238218,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1142100/header.jpg"
     },
     {
-      "appid": 2357570,
-      "name": "Overwatch®",
-      "minutes": 1571,
-      "hours": 26.2,
+      "appid": 2379780,
+      "name": "Balatro",
+      "minutes": 1541,
+      "hours": 25.7,
       "pct": 0.7,
-      "last_played": "Jul 22, 2026",
-      "last_played_ts": 1784775027,
-      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2357570/header.jpg"
+      "last_played": "Nov 12, 2026",
+      "last_played_ts": 1794460786,
+      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2379780/header.jpg"
     },
     {
       "appid": 817130,
@@ -201,16 +211,6 @@
       "last_played": "Feb 11, 2024",
       "last_played_ts": 1707695894,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/817130/header.jpg"
-    },
-    {
-      "appid": 2379780,
-      "name": "Balatro",
-      "minutes": 1486,
-      "hours": 24.8,
-      "pct": 0.7,
-      "last_played": "Sep 11, 2026",
-      "last_played_ts": 1789104381,
-      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2379780/header.jpg"
     },
     {
       "appid": 2828500,
@@ -271,6 +271,16 @@
       "last_played": "Nov 13, 2020",
       "last_played_ts": 1605252655,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/317360/header.jpg"
+    },
+    {
+      "appid": 1912410,
+      "name": "Minecraft Dungeons II",
+      "minutes": 667,
+      "hours": 11.1,
+      "pct": 0.3,
+      "last_played": "Oct 09, 2026",
+      "last_played_ts": 1791589390,
+      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1912410/header.jpg"
     },
     {
       "appid": 666570,
@@ -335,11 +345,11 @@
     {
       "appid": 2968420,
       "name": "PowerWash Simulator 2",
-      "minutes": 348,
+      "minutes": 349,
       "hours": 5.8,
       "pct": 0.2,
-      "last_played": "Jul 18, 2026",
-      "last_played_ts": 1784420985,
+      "last_played": "Nov 11, 2026",
+      "last_played_ts": 1794439642,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2968420/header.jpg"
     },
     {
@@ -481,6 +491,16 @@
       "last_played": "Jun 02, 2022",
       "last_played_ts": 1654206919,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg"
+    },
+    {
+      "appid": 1422450,
+      "name": "Deadlock",
+      "minutes": 140,
+      "hours": 2.3,
+      "pct": 0.1,
+      "last_played": "Oct 11, 2026",
+      "last_played_ts": 1791692011,
+      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/header.jpg"
     },
     {
       "appid": 1850960,
@@ -643,6 +663,16 @@
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1552350/header.jpg"
     },
     {
+      "appid": 1817070,
+      "name": "Marvel’s Spider-Man Remastered",
+      "minutes": 78,
+      "hours": 1.3,
+      "pct": 0.0,
+      "last_played": "Nov 11, 2026",
+      "last_played_ts": 1794454595,
+      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1817070/header.jpg"
+    },
+    {
       "appid": 1987080,
       "name": "Inside the Backrooms",
       "minutes": 76,
@@ -671,16 +701,6 @@
       "last_played": "Jan 02, 2023",
       "last_played_ts": 1672685883,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/246620/header.jpg"
-    },
-    {
-      "appid": 1817070,
-      "name": "Marvel’s Spider-Man Remastered",
-      "minutes": 58,
-      "hours": 1.0,
-      "pct": 0.0,
-      "last_played": "Sep 21, 2026",
-      "last_played_ts": 1790023891,
-      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1817070/header.jpg"
     },
     {
       "appid": 334230,
@@ -791,16 +811,6 @@
       "last_played": "Jan 04, 2016",
       "last_played_ts": 1451946738,
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/354140/header.jpg"
-    },
-    {
-      "appid": 1422450,
-      "name": "Deadlock",
-      "minutes": 17,
-      "hours": 0.3,
-      "pct": 0.0,
-      "last_played": "Mar 19, 2026",
-      "last_played_ts": 1773968778,
-      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/header.jpg"
     },
     {
       "appid": 1061090,
@@ -1283,16 +1293,6 @@
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1817190/header.jpg"
     },
     {
-      "appid": 1912410,
-      "name": "Minecraft Dungeons II",
-      "minutes": 0,
-      "hours": 0.0,
-      "pct": 0.0,
-      "last_played": null,
-      "last_played_ts": 0,
-      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1912410/header.jpg"
-    },
-    {
       "appid": 1971870,
       "name": "Mortal Kombat 1",
       "minutes": 0,
@@ -1333,5 +1333,5 @@
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2668510/header.jpg"
     }
   ],
-  "last_updated": "September 22, 2026"
+  "last_updated": "December 4, 2026"
 }
