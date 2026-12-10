@@ -1178,5 +1178,22 @@
         "rating": "⭐⭐⭐½"
       }
     ]
+  },
+  {
+    "title": "Breaking Bad",
+    "year": 2008,
+    "type": "Show",
+    "poster": "breaking-bad.jpg",
+    "rating": "",
+    "review": "",
+    "favorite_movie": false,
+    "favorite_show": false,
+    "watchlist": false,
+    "seasons": [
+      {
+        "title": "Season 1",
+        "rating": "⭐⭐⭐⭐⭐"
+      }
+    ]
   }
 ]

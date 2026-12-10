@@ -933,8 +933,8 @@
     "type": "Movie",
     "category": "p5",
     "poster": "captain-america-brave-new-world.jpg",
-    "rating": "⭐⭐⭐½",
-    "review": "i feel like most of the reviews for this movie are in bad faith. i am keeping it spoiler free, so i will say the movie is action packed and told a good story. you can at some points see what are very obvious reshoots, but that doesn’t take away that badly.\n\nLast Watched: February 17th, 2025"
+    "rating": "⭐⭐½",
+    "review": "now that i’ve given this loads of time to settle and revisited, there’s a lot more about this film i don’t like than stuff i do. some portions of it look nice, but i can visually see the green screen at parts now. if they didn’t show red hulk in the trailers i think it’d be cooler, but we’re building up a major reveal that already was revealed before? and a lot of it just “happens”. i feel so bored throughout a majority of it unfortunately to no fault of the actors, just a bad spliced together story\n\nLast Watched: November 13th, 2026"
   },
   {
     "title": "Moon Knight",
@@ -1322,7 +1322,7 @@
         "rating": "⭐⭐⭐⭐"
       },
       {
-        "title": "Episode 4: Motendo / Lifedeath (1)",
+        "title": "Episode 4: Motendo / Lifedeath – Part 1",
         "rating": "⭐⭐⭐½"
       },
       {
@@ -1330,7 +1330,7 @@
         "rating": "⭐⭐⭐⭐⭐"
       },
       {
-        "title": "Episode 6: Lifedeath (2)",
+        "title": "Episode 6: Lifedeath – Part 2",
         "rating": "⭐⭐⭐⭐"
       },
       {
@@ -1338,15 +1338,15 @@
         "rating": "⭐⭐⭐⭐½"
       },
       {
-        "title": "Episode 8: Tolerance Is Extinction (1)",
+        "title": "Episode 8: Tolerance Is Extinction – Part 1",
         "rating": "⭐⭐⭐⭐⭐"
       },
       {
-        "title": "Episode 9: Tolerance Is Extinction (2)",
+        "title": "Episode 9: Tolerance Is Extinction – Part 2",
         "rating": "⭐⭐⭐⭐⭐"
       },
       {
-        "title": "Episode 11: None",
+        "title": "Episode 10: Tolerance Is Extinction – Part 3",
         "rating": "⭐⭐⭐⭐⭐"
       }
     ]
@@ -1511,38 +1511,146 @@
     ]
   },
   {
-    "title": "Daredevil Born Again Season 1",
-    "year": 2025,
-    "type": "Show",
-    "category": "watching",
-    "poster": "daredevil-born-again-season-1.jpg",
-    "rating": "",
-    "review": ""
-  },
-  {
-    "title": "Thunderbolts",
+    "title": "Thunderbolts*",
     "year": 2025,
     "type": "Movie",
-    "category": "watching",
+    "category": "p5",
     "poster": "thunderbolts.jpg",
-    "rating": "",
-    "review": ""
+    "rating": "⭐⭐⭐⭐½",
+    "review": "i absolutely love this movie and the message it sends, the tone it has, and the characters we spend time with. a wise man once said marvel is at its best when it’s bringing mental health and relating the movies to real life, and this movie does such an impeccable job at all of it. florence. pugh. what a talent. what an actor. she makes you FEEL her depression with her delivery and acting that you’re reminded of moments in your own life where you can relate. everyone does their part in this, but she is one of, if not the best casting decisions marvel has ever made. my only nitpick is wanting to see more time on everyone else’s trauma, and maybe some more time with taskmaster! x\n\nLast Watched: November 13th, 2026"
   },
   {
     "title": "Ironheart",
     "year": 2025,
     "type": "Show",
-    "category": "watching",
+    "category": "p5",
     "poster": "ironheart.jpg",
-    "rating": "",
-    "review": ""
+    "rating": "⭐⭐⭐",
+    "review": "honestly, i came out of this liking it a lot more than i previously anticipated. i think most of the complaints were bad faith dumb stuff because the show isn’t actually bad! the reason ive rated it 3 is firstly i just am not a fan of how marvel does some of their tv shows. one season, 6 episodes, and half of them could be considered filler. they aren’t “movies” split into 6 episodes like some says or if this was a movie it wouldn’t be great, but it’s definitely trying to work around a set timeframe when there maybe isn’t that much story to tell. i think a special presentation would’ve been a better format. my other gripe is the consistent regression of riri, its formatted like a show of learning her lesson and moving on from grief and such, and learning from our mistakes, but then the regression keeps happing with every choice, and then the ultimate ending there. it’d be fine and i’d be very interested to see where that ends up going forward, but i have no faith that any of these characters show up every again making the whole thing feel quite frustrating. beyond that, fun story and great characters!\n\nLast Watched: November 15th, 2026",
+    "episodes": [
+      {
+        "title": "Episode 1: Take Me Home",
+        "rating": "⭐⭐⭐"
+      },
+      {
+        "title": "Episode 2: Will the Real Natalie Please Stand Up?",
+        "rating": "⭐⭐⭐½"
+      },
+      {
+        "title": "Episode 3: We in Danger, Girl",
+        "rating": "⭐⭐⭐½"
+      },
+      {
+        "title": "Episode 4: Bad Magic",
+        "rating": "⭐⭐⭐½"
+      },
+      {
+        "title": "Episode 5: Karma's a Glitch",
+        "rating": "⭐⭐⭐"
+      },
+      {
+        "title": "Episode 6: The Past Is the Past",
+        "rating": "⭐⭐⭐½"
+      }
+    ]
   },
   {
     "title": "The Fantastic Four: First Steps",
     "year": 2025,
     "type": "Movie",
-    "category": "watching",
+    "category": "p6",
     "poster": "the-fantastic-four-first-steps.jpg",
+    "rating": "⭐⭐⭐⭐",
+    "review": "best version of the fantastic four by a mile, which is why i edge this over the original. i think skipping how they got their powers was so smart and well done, and that their theme really adds to every moment in the score. johnny storm STEALS the show here for me. just the best version of him for me, sue being treated as important as she should be finally as well, it’s just very fun. i still think to this day galactus should’ve won, especially with the direction of doomsday but i understand why they didn’t.\n\nLast Watched: November 28th, 2026"
+  },
+  {
+    "title": "Wonder Man",
+    "year": 2025,
+    "type": "Show",
+    "category": "p6",
+    "poster": "wonder-man.jpg",
+    "rating": "⭐⭐⭐⭐½",
+    "review": "oh MAN i knew this show was good going into it but it genuinely has taken me aback how much i loved this. simon and trevor had IMPECCABLE chemistry. trevor as a whole was so good in this show, where almost every scene he’s in he’s stealing it in some way. simon is so, so good at every moment as well, someone who has powers but doesn’t want to use them and hides it well. for a marvel show, there’s rarely ever any action and it’s somehow GREAT. a show that can rely on good acting and storytelling rather than punch and kick moments all of the time is a massive win for me. it’s gutting that season 2 of this is cancelled, i genuinely do believe this is one of their best shows and i would love to see where both simon or trevor end up.\n\nLast Watched: December 2nd, 2026",
+    "episodes": [
+      {
+        "title": "Episode 1: Matinee",
+        "rating": "⭐⭐⭐⭐"
+      },
+      {
+        "title": "Episode 2: Self-Tape",
+        "rating": "⭐⭐⭐⭐"
+      },
+      {
+        "title": "Episode 3: Pacoima",
+        "rating": "⭐⭐⭐⭐"
+      },
+      {
+        "title": "Episode 4: Doorman",
+        "rating": "⭐⭐⭐⭐½"
+      },
+      {
+        "title": "Episode 5: Found Footage",
+        "rating": "⭐⭐⭐½"
+      },
+      {
+        "title": "Episode 6: Callback",
+        "rating": "⭐⭐⭐⭐½"
+      },
+      {
+        "title": "Episode 7: Kathy Friedman",
+        "rating": "⭐⭐⭐⭐½"
+      },
+      {
+        "title": "Episode 8: Yucca Valley",
+        "rating": "⭐⭐⭐⭐⭐"
+      }
+    ]
+  },
+  {
+    "title": "X-Men '97 Season 2",
+    "year": 2026,
+    "type": "Show",
+    "category": "p6",
+    "poster": "x-men-97-season-2.jpg",
+    "rating": "⭐⭐⭐⭐",
+    "review": "i think no matter what this season was never going to live in the glory of the first. i enjoyed it a LOT more on first release, but it had also been a really long time since i saw the masterpiece of season one. now having rewatched them so close together, i just can visually see a decline and i understand some complaints that it didn’t feel that connected or linear. it’s not bad still, most of it is quite good, but it doesn’t feel like it was as consistent. i absolutely love some of the key shining moments for those like kurt, magneto, rogue. i like that this season explored a lot of characters that maybe didn’t get as much time last season or wasn’t even in it. polaris is a LOVELY addition, and i really hope to see a lot more of her next season. apocalypse was very well built for the first episodes, just a weird final episodes with him. i do look forward to seeing what happens next with everyone after the events of the finale\n\nLast Watched: December 10th, 2026",
+    "episodes": [
+      {
+        "title": "Episode 1: Days of Past Future",
+        "rating": "⭐⭐⭐½"
+      },
+      {
+        "title": "Episode 2: A Force to Be Reckoned With",
+        "rating": "⭐⭐⭐⭐"
+      },
+      {
+        "title": "Episode 3: Rise of Apocalypse (1)",
+        "rating": "⭐⭐⭐⭐½"
+      },
+      {
+        "title": "Episode 5: Weapon X, Lies, and DVDs",
+        "rating": "⭐⭐⭐"
+      },
+      {
+        "title": "Episode 6: Danger.Exe",
+        "rating": "⭐⭐⭐⭐"
+      },
+      {
+        "title": "Episode 7: Strange Land, Savage Heart",
+        "rating": "⭐⭐⭐½"
+      },
+      {
+        "title": "Episode 8: The Dead Man's Hand",
+        "rating": "⭐⭐⭐⭐½"
+      }
+    ]
+  },
+  {
+    "title": "Daredevil Born Again Season 1",
+    "year": 2025,
+    "type": "Show",
+    "category": "watching",
+    "poster": "daredevil-born-again-season-1.jpg",
     "rating": "",
     "review": ""
   },
@@ -1561,15 +1669,6 @@
     "type": "Show",
     "category": "watching",
     "poster": "marvel-zombies.jpg",
-    "rating": "",
-    "review": ""
-  },
-  {
-    "title": "Wonder Man",
-    "year": 2025,
-    "type": "Show",
-    "category": "watching",
-    "poster": "wonder-man.jpg",
     "rating": "",
     "review": ""
   },
@@ -1601,15 +1700,6 @@
     "review": ""
   },
   {
-    "title": "X-Men '97 Season 2",
-    "year": 2026,
-    "type": "Show",
-    "category": "watching",
-    "poster": "x-men-97-season-2.jpg",
-    "rating": "",
-    "review": ""
-  },
-  {
     "title": "Spider-Man: Brand New Day",
     "year": 2026,
     "type": "Movie",
@@ -1617,5 +1707,20 @@
     "poster": "spider-man-brand-new-day.jpg",
     "rating": "",
     "review": ""
+  },
+  {
+    "title": "VisionQuest",
+    "year": 2026,
+    "type": "Show",
+    "category": "watching",
+    "poster": "visionquest.jpg",
+    "rating": "",
+    "review": "",
+    "episodes": [
+      {
+        "title": "Episode 1: No Strings",
+        "rating": "⭐⭐⭐⭐"
+      }
+    ]
   }
 ]

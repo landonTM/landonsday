@@ -9,12 +9,12 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Marvel — Landon's Day">
-    <meta property="og:description" content="Every MCU movie and show, rated and reviewed one by one, from Blade to Phase Five.">
+    <meta property="og:description" content="Every MCU movie and show, rated and reviewed one by one, from Blade to Phase Six.">
     <meta property="og:url" content="https://www.landonday.com/marvel">
     <meta property="og:image" content="https://www.landonday.com/assets/images/marvel.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Marvel — Landon's Day">
-    <meta name="twitter:description" content="Every MCU movie and show, rated and reviewed one by one, from Blade to Phase Five.">
+    <meta name="twitter:description" content="Every MCU movie and show, rated and reviewed one by one, from Blade to Phase Six.">
     <meta name="twitter:image" content="https://www.landonday.com/assets/images/marvel.jpg">
     <link rel="stylesheet" href="./assets/css/halloween.css">
     <script src="./assets/js/halloween.js"></script>
@@ -48,7 +48,7 @@
                 <div class="cover-blurb" id="coverBlurb"></div>
                 <div class="cover-seal">Approved<br>by<br>Rosie</div>
                 <div class="cover-caption">
-                    <div class="narration" id="coverNarration">From Blade to Phase Five, one fan watches it all… and has opinions.</div>
+                    <div class="narration" id="coverNarration">From Blade to Phase Six, one fan watches it all… and has opinions.</div>
                 </div>
             </div>
             <div class="cover-stats">
@@ -80,9 +80,9 @@
             <div class="modal-main">
                 <h2 class="modal-title" id="modalTitle"></h2>
                 <div class="modal-meta" id="modalMeta"></div>
-                <div class="modal-episodes" id="modalEpisodes" style="display:none;"></div>
                 <div class="modal-review" id="modalReview"></div>
                 <div class="narration modal-last-watched" id="modalLastWatched" style="display:none;"></div>
+                <div class="modal-episodes" id="modalEpisodes" style="display:none;"></div>
             </div>
         </div>
     </div>
@@ -106,6 +106,7 @@
             { key: "sony", label: "Sony's Spider-Man Universe", narration: "In a universe with, somehow, no Spider-Man…" },
             { key: "p4", label: "Phase Four", narration: "After the snap, the multiverse cracks wide open…" },
             { key: "p5", label: "Phase Five", narration: "And the story continues…" },
+            { key: "p6", label: "Phase Six", narration: "A family of four arrives from another Earth…" },
             { key: "watching", label: "Next Issue", narration: "Coming soon to a couch near you!", next: true }
         ];
 
@@ -146,7 +147,7 @@
         const COVER_BLURBS = ["THE SNAP!", "WHO IS THE BEST AVENGER?!", "NOW WITH {n} REVIEWS!", "{five} PERFECT 5s INSIDE!", "SPOILERS AHEAD!", "NOT ALL HEROES GET 5 STARS!"];
         const COVER_TAGLINES = ["Every movie & show, rated one by one", "The multiverse, reviewed", "Earth's mightiest opinions", "Collector's edition!"];
         const COVER_NARRATIONS = [
-            "From Blade to Phase Five, one fan watches it all… and has opinions.",
+            "From Blade to Phase Six, one fan watches it all… and has opinions.",
             "One man. Every Marvel movie. No skipping the bad ones.",
             "In this issue: triumphs, tragedies, and at least one Morbius.",
             "Reviews so honest, Nick Fury classified them."
@@ -265,6 +266,36 @@
             return text + `<span class="modal-rating-empty">${'☆'.repeat(Math.max(0, 5 - used))}</span>`;
         }
 
+        // Episode guide: a numbered badge, the title, and five stars
+        // (faded where unearned, cut down the middle for ½). Perfect 5s get
+        // a highlighter stripe, and the header calls out the best one.
+        function episodeGuide(episodes) {
+            const rows = episodes.map((ep, i) => {
+                const m = ep.title.match(/^Episode\s+(\d+):\s*(.*)$/);
+                return { no: m ? m[1] : String(i + 1), name: m ? m[2] : ep.title, v: ratingValue(ep.rating) };
+            });
+            const rated = rows.filter(r => r.v !== null);
+            let head = `<span class="ep-guide-title">Episode Guide</span>`;
+            if (rated.length > 1) {
+                const avg = rated.reduce((n, r) => n + r.v, 0) / rated.length;
+                const best = rated.reduce((a, b) => (b.v > a.v ? b : a));
+                const tops = rated.filter(r => r.v === best.v);
+                const pick = tops.length === 1 ? `best: #${best.no}`
+                    : best.v === 5 ? `${tops.length} perfect 5s`
+                    : tops.length <= 3 ? `best: ${tops.map(r => '#' + r.no).join(' & ')}`
+                    : `best: ${best.v}★`;
+                head += `<span class="ep-guide-stat">avg ${avg.toFixed(1)}★ · ${pick}</span>`;
+            }
+            return `<div class="ep-guide-head">${head}</div><ol class="ep-guide">` + rows.map(r => `
+                <li class="ep${r.v === 5 ? ' perfect' : ''}${r.v !== null && r.v <= 2 ? ' low' : ''}">
+                    <span class="ep-no">${esc(r.no)}</span>
+                    <span class="ep-name">${esc(r.name)}</span>
+                    ${r.v === null ? '<span class="ep-score none">—</span>' : `
+                    <span class="ep-stars" role="img" aria-label="${r.v} out of 5">${[0, 1, 2, 3, 4].map(k => `<i style="--f:${Math.max(0, Math.min(1, r.v - k)) * 100}%"></i>`).join('')}</span>
+                    <span class="ep-score">${r.v}</span>`}
+                </li>`).join('') + '</ol>';
+        }
+
         function openModal(item, sourcePanel) {
             document.getElementById('modalTitle').textContent = item.title;
             document.getElementById('modalMeta').textContent = `${item.year} • ${item.type}`;
@@ -277,11 +308,9 @@
 
             const eps = document.getElementById('modalEpisodes');
             const hasEps = item.episodes && item.episodes.length > 0;
-            eps.innerHTML = hasEps ? item.episodes.map(ep =>
-                `<div class="modal-episode-row"><span class="ep-name">${esc(ep.title)}</span><span class="ep-rating">${ep.rating || ''}</span></div>`
-            ).join('') : '';
+            eps.innerHTML = hasEps ? episodeGuide(item.episodes) : '';
             eps.style.display = hasEps ? 'block' : 'none';
-            document.getElementById('modalSeasonLabel').style.display = hasEps ? 'block' : 'none';
+            document.getElementById('modalSeasonLabel').style.display = hasEps && item.rating ? 'block' : 'none';
 
             document.getElementById('modalRating').innerHTML = item.rating ? renderStars(item.rating) : '';
 

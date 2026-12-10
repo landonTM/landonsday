@@ -142,5 +142,29 @@
     "episodeTitle": "Pilot",
     "poster": "breaking-bad.jpg",
     "watchedDate": "November 11th, 2026"
+  },
+  {
+    "show": "Breaking Bad",
+    "season": 2,
+    "episode": 2,
+    "episodeTitle": "Grilled",
+    "poster": "breaking-bad.jpg",
+    "watchedDate": "November 16th, 2026"
+  },
+  {
+    "show": "Breaking Bad",
+    "season": 2,
+    "episode": 8,
+    "episodeTitle": "Better Call Saul",
+    "poster": "breaking-bad.jpg",
+    "watchedDate": "December 3rd, 2026"
+  },
+  {
+    "show": "Breaking Bad",
+    "season": 2,
+    "episode": 9,
+    "episodeTitle": "4 Days Out",
+    "poster": "breaking-bad.jpg",
+    "watchedDate": "December 3rd, 2026"
   }
 ]
