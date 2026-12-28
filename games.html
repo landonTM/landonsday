@@ -111,6 +111,35 @@
             </div>
         </section>
 
+        <!-- ======== title history (Steam Replay 2022-2026) ======== -->
+        <section class="th-wrap" id="titles" aria-labelledby="titlesH" hidden>
+            <div class="hang-sign"><h2 id="titlesH">Title History</h2></div>
+            <p class="aisle-note">whatever I played most each month is the champion. five years of Steam Replay, one belt.</p>
+            <div class="th">
+                <div class="th-stage">
+                    <div id="thBelt"></div>
+                    <p class="th-now" id="thNow" aria-live="polite"></p>
+                </div>
+                <div class="th-card" id="thCard"></div>
+                <div class="th-board">
+                    <div class="th-bar"><span id="thSum"></span><button type="button" id="thPlay">▶ play all five years</button></div>
+                    <div class="th-grid" id="thGrid"></div>
+                    <p class="fine">pick a month or a year. each new gold plate is a title change.</p>
+                </div>
+            </div>
+            <div class="th th-more">
+                <div class="th-book">
+                    <h3>Record book</h3>
+                    <ul id="thRecords"></ul>
+                </div>
+                <div class="th-tapewrap">
+                    <h3>Tale of the tape</h3>
+                    <table id="thTape"></table>
+                    <p class="fine">*these years got a boost from old progress syncing over all at once. Steam counts January 1 to December 14 each year.</p>
+                </div>
+            </div>
+        </section>
+
         <!-- ======== achievement wall ======== -->
         <section class="ach-wrap" aria-labelledby="achH" hidden>
             <div class="hang-sign"><h2 id="achH">Achievement Wall</h2></div>
@@ -164,6 +193,7 @@
     <script src="./assets/js/games-data.js"></script>
     <script src="./assets/js/games-channels.js"></script>
     <script src="./assets/js/zoomies.js"></script>
+    <script src="./assets/js/title-history.js"></script>
     <script src="./assets/js/arcade.js"></script>
 </body>
 </html>

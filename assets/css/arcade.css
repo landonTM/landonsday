@@ -4,7 +4,7 @@
    Games — Landon's Arcade
    A late-night arcade: neon sign out front, a player card and token machine,
    nine cabinets on cosmic carpet (one is playable: zoomies.js), a high-score
-   board, an achievement wall, a ticket machine and a prize counter.
+   board, a title belt lineage (title-history.js), an achievement wall, a ticket machine and a prize counter.
    The per-game stats (games-channels.js) open on a big arcade screen and are
    re-skinned dark below, on top of wii-channels.css.
    ================================ */
@@ -32,6 +32,10 @@
 
 .arcade, .arcade * { box-sizing: border-box; }
 .arcade { overflow-x: clip; }
+/* styles.css hides overflow on html AND body, which turns off position: sticky. The Title History belt needs it on phones;
+   the nav keeps scrolling away like it always has. */
+body.arcade-page { overflow: visible; overflow-x: clip; }
+.arcade-page .site-nav { position: relative; }
 .fine { margin: 0.3rem 0 0; font-size: 0.75rem; color: #8b84a8; font-style: italic; }
 .fine.center { text-align: center; margin-top: 1rem; }
 
@@ -453,6 +457,100 @@
 .rc-p.center { margin-top: 0.8rem; text-align: center; }
 .rc-total { display: flex; justify-content: space-between; margin-top: 0.9rem; padding: 0.6rem 0; border-block: 2px solid #241f1a; font-size: 1.05rem; font-weight: 700; }
 .rc-code { height: 46px; margin: 1.1rem 0.6rem 0; background: repeating-linear-gradient(90deg, #241f1a 0 2px, transparent 2px 5px, #241f1a 5px 9px, transparent 9px 11px, #241f1a 11px 12px, transparent 12px 16px, #241f1a 16px 19px, transparent 19px 21px); }
+
+/* ================= title history (title-history.js) ================= */
+.th-wrap[hidden] { display: none; }
+.th-wrap .hang-sign h2 { border-color: #ffcf3f; text-shadow: 0 0 8px #ffcf3f, 0 0 20px #d3263c; box-shadow: 0 0 14px #ffcf3f, inset 0 0 14px rgba(255, 207, 63, 0.35); color: #fff8dd; }
+.th { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 1.6rem 2rem; max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+.th-more { margin-top: 1.8rem; }
+.th h3 { margin: 0 0 1rem; font: 400 0.7rem/1.5 var(--px); color: #ffcf3f; }
+.th-stage { padding: 1.6rem 1rem 1.2rem; border-radius: 14px; text-align: center; background: radial-gradient(ellipse 60% 75% at 50% 30%, rgba(211, 38, 60, 0.4), transparent 75%), linear-gradient(#1d1420, #0e0a12); box-shadow: 0 0 0 1px var(--edge); }
+.th-belt { display: block; width: 100%; height: auto; filter: drop-shadow(0 12px 14px rgba(0, 0, 0, 0.65)); }
+.th-belt text { text-anchor: middle; font-family: var(--block); }
+.th-eng { font-size: 15px; letter-spacing: 1px; fill: #4a2b04; }
+.th-eng.big { font-size: 22px; }
+.th-t1 { font-size: 32px; fill: #ffe9a6; }
+.th-t2 { font-size: 24px; fill: #ffe9a6; }
+.th-t3 { font-size: 36px; fill: #ffe9a6; }
+.th-t4 { font-size: 11.5px; fill: #ffe9a6; }
+.th-vac { font-size: 26px; fill: #7a6440; }
+.th-now { display: grid; gap: 0.25rem; margin: 1rem 0 0; min-height: 5.4rem; align-content: start; }
+.th-now em { font: 600 0.82rem var(--round); color: #ffcf3f; }
+.th-now b { font: 400 clamp(1.2rem, 3.4vw, 1.7rem)/1.15 var(--block); color: #fff; }
+.th-now span { font-size: 0.9rem; color: #c9c3dd; }
+.th-card { padding: 1.2rem 1.2rem 1rem; border-radius: 14px; background: var(--panel-2); box-shadow: 0 0 0 1px var(--edge); }
+.th-card ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.th-card li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.2rem 0.8rem; font-size: 0.88rem; color: #d9d4ea; }
+.th-card li b { font-variant-numeric: tabular-nums; }
+.th-card li small { font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
+.th-card li i { grid-column: 1 / -1; height: 5px; border-radius: 3px; background: linear-gradient(90deg, #8f7fb8 var(--w), rgba(255, 255, 255, 0.08) var(--w)); }
+.th-card li.win { font-weight: 700; color: #fff; }
+.th-card li.win i { background: linear-gradient(90deg, #ffcf3f var(--w), rgba(255, 255, 255, 0.08) var(--w)); }
+.th-card p { margin: 1rem 0 0; font-size: 0.8rem; line-height: 1.5; color: var(--muted); }
+.th-also { display: block; margin-bottom: 0.5rem; }
+.th-board, .th-book, .th-tapewrap { grid-column: 1 / -1; }
+.th-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem 1rem; margin-bottom: 0.9rem; font-size: 0.9rem; color: #c9c3dd; }
+.th-bar button { padding: 0.6rem 1rem; border: 0; border-radius: 8px; background: #ffcf3f; color: #2a1a02; font: 700 0.85rem var(--round); cursor: pointer; }
+.th-bar button:hover { background: #ffe07e; }
+.th-grid { display: grid; gap: 0.7rem; }
+.th-row { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 0.6rem; align-items: start; }
+.th-year { height: 41px; border: 0; border-radius: 6px; background: rgba(255, 207, 63, 0.12); color: #ffcf3f; font: 400 0.95rem var(--block); cursor: pointer; }
+.th-year:hover { background: rgba(255, 207, 63, 0.25); }
+.th-year.on { background: #ffcf3f; color: #2a1a02; }
+.th-months { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); row-gap: 0.4rem; }
+.th-m { position: relative; display: block; min-width: 0; padding: 0 2px; border: 0; background: none; cursor: pointer; }
+.th-m img, .th-m > span { display: block; width: 100%; aspect-ratio: 460 / 215; object-fit: cover; border-radius: 4px; background: #07050b; filter: brightness(0.8); }
+.th-m > span { background: none; box-shadow: inset 0 0 0 1px #4b4565; }
+.th-m:hover img { filter: none; }
+.th-m.on img, .th-m.on > span { filter: none; box-shadow: 0 0 0 3px #fff, 0 0 16px rgba(255, 207, 63, 0.9); position: relative; z-index: 1; }
+/* the strap under each reign, with a gold plate where the title changed hands */
+.th-m i { display: block; height: 9px; margin: 6px -2px 0; background: linear-gradient(#4a4152, #221d28); }
+.th-m.first i { margin-left: 0; border-radius: 4px 0 0 4px; }
+.th-m.last i { margin-right: 0; border-radius: 0 4px 4px 0; }
+.th-m.first.last i { border-radius: 4px; }
+.th-m.vacant i { background: none; }
+.th-m.first i::before { content: ''; display: block; width: min(24px, 60%); height: 13px; border-radius: 3px; transform: translateY(-2px); background: linear-gradient(120deg, #fff3b8, #e9b63a 40%, #b97a14); }
+.th-m small { display: block; margin-top: 3px; font: 600 0.7rem var(--round); color: var(--muted); }
+.th-m.on small { color: #fff; }
+.th-book ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; }
+.th-book li { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 0.8rem; align-items: center; padding: 0.7rem; border-radius: 10px; background: var(--panel-2); box-shadow: 0 0 0 1px var(--edge); }
+.th-book img { width: 100%; aspect-ratio: 460 / 215; object-fit: cover; border-radius: 5px; }
+.th-book div { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
+.th-book em { font: 600 0.75rem var(--round); color: #ffcf3f; }
+.th-book b { font: 700 0.92rem/1.25 var(--round); color: #fff; }
+.th-book span { font-size: 0.78rem; line-height: 1.4; color: var(--muted); }
+#thTape { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+#thTape thead td, #thTape tbody th { width: 27%; }
+#thTape th, #thTape td { padding: 0.6rem 0.4rem; text-align: center; border-bottom: 1px solid var(--edge); }
+#thTape thead th { font: 400 1rem var(--block); color: #fff; }
+#thTape tbody th { padding-left: 0; text-align: left; font-weight: 500; color: #c9c3dd; }
+#thTape td { color: #d9d4ea; }
+#thTape td.best { font-weight: 800; color: #ffcf3f; }
+#thTape td small { font-size: 0.78em; }
+#thTape sup { font-size: 0.7em; line-height: 0; }
+#thTape img { display: block; width: 100%; max-width: 132px; margin: 0 auto; aspect-ratio: 460 / 215; object-fit: cover; border-radius: 5px; }
+@media (max-width: 899px) {
+  .th { display: flex; flex-direction: column; gap: 1.4rem; }
+  .th-stage { position: sticky; top: var(--th-top, 0px); z-index: 5; margin: 0 -16px; padding: 0.7rem 12px; border-radius: 0; background: radial-gradient(ellipse 60% 75% at 50% 30%, rgba(211, 38, 60, 0.45), transparent 75%), #130d16; box-shadow: 0 10px 18px rgba(0, 0, 0, 0.6); }
+  .th-belt { max-width: 400px; margin: 0 auto; }
+  .th-now { margin-top: 0.4rem; min-height: 4.4rem; gap: 0.1rem; }
+  .th-now b { font-size: 1.05rem; }
+  .th-now span { font-size: 0.82rem; }
+  .th-board { order: 1; } .th-card { order: 2; } .th-book { order: 3; } .th-tapewrap { order: 4; }
+  .th-book ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .th-row { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; }
+  .th-year { justify-self: start; height: 36px; padding: 0 1rem; }
+  .th-months { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .th-book ul { grid-template-columns: minmax(0, 1fr); }
+  #thTape { font-size: 0.85rem; }
+  #thTape thead td { display: none; }
+  #thTape tr { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: center; }
+  #thTape tbody tr { padding: 0.5rem 0; border-bottom: 1px solid var(--edge); }
+  #thTape th, #thTape td { width: auto; padding: 0.2rem; border: 0; }
+  #thTape tbody th { width: auto; grid-column: 1 / -1; padding-left: 0; font-size: 0.8rem; }
+}
 
 /* nine machines: a row of five and a row of four on wide screens */
 @media (min-width: 1220px) {

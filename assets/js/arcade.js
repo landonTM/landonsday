@@ -291,8 +291,9 @@
         const row = (l, v) => `<div class="rc-row"><span>${esc(l)}</span><i></i><b>${esc(v)}</b></div>`;
         const head = t => `<div class="rc-h">${esc(t)}</div>`;
         const inYear = ts => ts && new Date(ts * 1000).getFullYear() === year;
-        // Steam only remembers the last time each game was opened, so "games played" is only true for the current year.
-        const played = current ? (DATA.games?.games || []).filter(g => inYear(g.last_played_ts)).length : 0;
+        // Steam only remembers the last time each game was opened, so past years come from Steam Replay (2022 on).
+        const rep = DATA.replay?.years.find(v => v.year === year);
+        const played = rep?.games || (current ? (DATA.games?.games || []).filter(g => inYear(g.last_played_ts)).length : 0);
         const lords = (DATA.rivals?.heroes || []).filter(h => new Date(h.dateObtained).getFullYear() === year);
         const peak = Math.max(...y.months), busiest = y.months.indexOf(peak);
         const best = y.best_day && new Date(`${y.best_day.date}T12:00:00`);
@@ -302,6 +303,7 @@
                 ${row('achievements', y.count)}
                 ${row(y.count === 1 ? 'game it came from' : 'games they came from', y.games.length)}
                 ${played ? row('steam games played', played) : ''}
+                ${rep ? row('longest daily streak', `${rep.streak} days`) : ''}
                 ${row('busiest month', `${MONTHS[busiest]} (${peak})`)}
                 ${best && y.best_day.count > 1 ? row('best single day', `${short(best)} (${y.best_day.count})`) : ''}
                 <div class="rc-months" role="img" aria-label="${esc(y.months.map((c, i) => `${MONTHS[i]} ${c}`).join(', '))}">${y.months.map((c, i) => `<span title="${MONTHS[i]}: ${c}"><i style="height:${c / peak * 100}%"></i><small>${MONTHS[i][0]}</small></span>`).join('')}</div>
@@ -382,13 +384,16 @@
     renderCabinets();
     const G = window.GamesData;
     const achP = fetch('./data/achievements.json').then(r => r.ok ? r.json() : null);
-    Promise.all([G.steam, G.rivals, G.hypixel, G.overwatch, achP].map(p => p.catch(() => null))).then(([games, rivals, hypixel, overwatch, ach]) => {
+    const replayP = fetch('./data/steam_replay.json').then(r => r.ok ? r.json() : null);
+    Promise.all([G.steam, G.rivals, G.hypixel, G.overwatch, achP, replayP].map(p => p.catch(() => null))).then(([games, rivals, hypixel, overwatch, ach, replay]) => {
         const data = x => x?.data || null;
         DATA = { games: data(games), rivals: data(rivals), hypixel: data(hypixel), overwatch: data(overwatch) };
         LIVE = { steam: games?.isLive, rivals: rivals?.isLive, hypixel: hypixel?.isLive, overwatch: overwatch?.isLive };
         DATA.top = (DATA.games?.games || []).slice().sort((a, b) => b.hours - a.hours);
         if (ach) DATA.ach = { ...ach, byApp: Object.fromEntries(ach.games.map(g => [g.appid, g])) };
+        DATA.replay = replay;
         renderCard();
+        if (replay) TitleHistory.mount($('#titles'), replay);
         renderAchievements();
         renderTickets();
         renderCabinets();
